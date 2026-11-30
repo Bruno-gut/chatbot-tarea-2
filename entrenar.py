@@ -39,7 +39,7 @@ SEMILLA = 42
 
 # Modelo y umbral elegidos para la app (justificación en el notebook, secciones 7 y 9)
 MODELO_FINAL = "SVM (LinearSVC)"
-UMBRAL_CONFIANZA = 0.40
+UMBRAL_CONFIANZA = 0.30
 CLASE_RECHAZO = "fuera_de_dominio"
 
 

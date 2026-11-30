@@ -54,7 +54,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "contacto_ubicacion": {
         "respuesta": (
-            "📍 **Datos de contacto de la UPQ**\n"
+            " **Datos de contacto de la UPQ**\n"
             "- **Dirección:** Carretera Estatal 420 s/n, El Marqués, Querétaro, C.P. 76240.\n"
             "- **Teléfono (conmutador):** (442) 101 9000.\n"
             "- **Sitio web:** https://www.upq.mx\n"
@@ -185,18 +185,23 @@ INTENCIONES = {
             "5. **Ingeniería en Manufactura Avanzada** — TSU en Procesos de Fabricación.\n"
             "6. **Licenciatura en Administración** — TSU en Gestión del Capital Humano.\n"
             "7. **Licenciatura en Comercio Internacional y Aduanas** — TSU en Procesos Logísticos.\n\n"
-            "Todos los programas están acreditados. Los cuatrimestres 6.º y 10.º son de **Estadía** en empresa."
+            "Todos los programas están acreditados. Los cuatrimestres 6.º y 10.º son de **Estadía** en empresa.\n\n"
+            "💡 Pregúntame por una carrera en específico (ej. *\"¿qué se ve en Mecatrónica?\"*) para ver su misión, "
+            "visión, perfil y mapa curricular."
         ),
+        # Solo preguntas GENERALES sobre la oferta. Las preguntas sobre una carrera
+        # concreta viven en las intenciones carrera_* y las de duración/TSU en
+        # duracion_carrera (iteración 3 del corpus).
         "variantes": [
             "que carreras tiene la upq", "que carreras ofrecen", "oferta educativa", "que ingenierias hay",
-            "que licenciaturas tienen", "cuantas carreras hay en la upq", "tienen ingenieria en inteligencia artificial",
-            "hay carrera de mecatronica", "tienen ingenieria automotriz", "que es el tsu",
-            "que titulo intermedio dan", "cuanto dura la carrera", "cuantos cuatrimestres son",
-            "tienen carrera de sistemas o software", "hay licenciatura en administracion", "tienen comercio internacional",
-            "que estudiar en la upq", "plan de estudios de mecatronica", "que materias lleva datos e inteligencia artificial",
-            "perfil de egreso de ingenieria en tecnologias de la informacion", "que es manufactura avanzada",
-            "tienen carrera de datos", "programas academicos de licenciatura", "opciones de ingenieria en la politecnica",
-            "que titulo obtengo al sexto cuatrimestre",
+            "que licenciaturas tienen", "cuantas carreras hay en la upq", "que estudiar en la upq",
+            "programas academicos de licenciatura", "opciones de ingenieria en la politecnica",
+            "que carreras puedo estudiar", "cuales son las carreras", "dame la lista de ingenierias",
+            "que programas educativos hay", "que puedo estudiar aqui", "carreras disponibles",
+            "cuantas ingenierias tienen", "cuantas licenciaturas hay", "que opciones de carrera tienen",
+            "oferta academica de la upq", "estoy indeciso que carreras hay", "todas las carreras de la politecnica",
+            "que carreras de ingenieria tienen", "me interesa estudiar ingenieria que opciones hay",
+            "nombres de las carreras", "catalogo de carreras",
         ],
     },
     # ------------------------------------------------------------------ #
@@ -617,11 +622,10 @@ VARIANTES_EXTRA = {
     ],
     "oferta_educativa": [
         "carreras de la upq", "que ingenierias ofrece la upq", "licenciaturas de la upq", "lista de carreras",
-        "ingenieria en datos e inteligencia artificial", "ingenieria mecatronica", "ingenieria en tecnologia automotriz",
-        "ingenieria en tecnologias de la informacion e innovacion digital", "ingenieria en manufactura avanzada",
-        "licenciatura en administracion", "licenciatura en comercio internacional y aduanas",
-        "que es el tecnico superior universitario", "titulo de tsu en la carrera", "mapa curricular de la carrera",
-        "cuantos cuatrimestres dura una ingenieria",
+        "ingenierias y licenciaturas", "las 7 carreras", "que carreras estan acreditadas",
+        "que licenciaturas ofrece la universidad", "oferta de carreras 2027", "carreras profesionales upq",
+        "que carreras hay en modalidad presencial", "tipos de carreras", "carreras de la politecnica de queretaro",
+        "en que me puedo inscribir", "que ingenierias y licenciaturas hay",
     ],
     "posgrados": [
         "maestrias de la upq", "posgrado en la upq", "costo de la maestria", "maestria en ingenieria administrativa costo",
@@ -721,6 +725,423 @@ VARIANTES_EXTRA = {
         "cual es la capital de alemania", "como instalo un programa", "que signo zodiacal soy",
     ],
 }
+# ---------------------------------------------------------------------- #
+# ITERACIÓN 3: intenciones nuevas
+#   - una intención por carrera (misión, visión, perfiles y mapa curricular)
+#   - duración y estructura de las carreras
+#   - mapa del campus / ubicación de edificios
+#   - servicios de biblioteca y préstamo de material deportivo
+# ---------------------------------------------------------------------- #
+INGLES = "Inglés I–VIII (uno por cuatrimestre)"
+
+NUEVAS_INTENCIONES = {
+    "carrera_mecatronica": {
+        "respuesta": (
+            "🤖 **Ingeniería en Mecatrónica (IM)** — 10 cuatrimestres · TSU en **Automatización** (6.º) · "
+            "Ingeniería Mecatrónica (10.º)\n\n"
+            "- **Objetivo:** crear, innovar y aplicar conocimientos en la automatización de procesos productivos, "
+            "mediante la sinergia de la ingeniería mecánica, el control inteligente y la electrónica.\n"
+            "- **Misión:** formar profesionales capaces de diseñar, desarrollar e integrar sistemas mecatrónicos, "
+            "combinando mecánica, electrónica, control y automatización, con un modelo basado en competencias.\n"
+            "- **Visión:** ser una carrera reconocida a nivel regional, nacional e internacional por el liderazgo y la "
+            "capacidad innovadora de sus egresados.\n"
+            "- **Perfil de ingreso:** Matemáticas, Física y Habilidades digitales.\n"
+            "- **Perfil de egreso:** supervisar sistemas automatizados, desarrollar soluciones de automatización, diseñar "
+            "sistemas mecatrónicos, usar Inteligencia Artificial e IoT, e integrar y programar robots industriales.\n\n"
+            "**Mapa curricular** (además de " + INGLES + "):\n"
+            "- **1.º** Fundamentos Matemáticos, Procesos Industriales, Metodología de la Programación, Metrología\n"
+            "- **2.º** Cálculo Diferencial, Física, Probabilidad y Estadística, Circuitos Eléctricos, Dibujo para Ingeniería\n"
+            "- **3.º** Cálculo Integral, Elementos Mecánicos, Electrónica Digital, Electrónica Analógica y de Potencia\n"
+            "- **4.º** Cálculo de Varias Variables, Materiales, Control de Motores Eléctricos, Sistemas Neumáticos e Hidráulicos, Instrumentación Industrial\n"
+            "- **5.º** Ecuaciones Diferenciales, Controladores Lógicos Programables (PLC), Procesos de Manufactura, Sistemas Automáticos\n"
+            "- **6.º** Estadía (TSU en Automatización)\n"
+            "- **7.º** Modelado y Simulación, Cinemática y Dinámica de Robots, Instrumentación Virtual, Sistemas Embebidos\n"
+            "- **8.º** Diseño Asistido por Computadora, Ingeniería de Control, Programación de Robots Industriales, CAM/CNC, Diseño de Sistemas Mecatrónicos\n"
+            "- **9.º** Sistemas Eléctricos Industriales, Control Avanzado, Administración de Mantenimiento, Manufactura Flexible\n"
+            "- **10.º** Estadía (Ingeniería Mecatrónica)\n\n"
+            "☎️ Dirección de carrera: ext. 311"
+        ),
+        "variantes": [
+            "que se ve en mecatronica", "materias de mecatronica", "mapa curricular de ingenieria mecatronica",
+            "plan de estudios de mecatronica", "hay carrera de mecatronica", "ingenieria mecatronica",
+            "mision de la carrera de mecatronica", "vision de mecatronica", "perfil de egreso de mecatronica",
+            "perfil de ingreso de mecatronica", "que hace un ingeniero mecatronico", "en mecatronica ven robots",
+            "que materias llevo en primer cuatrimestre de mecatronica", "mecatronica tiene programacion de plc",
+            "que tsu dan en mecatronica", "tsu en automatizacion", "de que trata la carrera de mecatronica",
+            "quiero estudiar mecatronica", "informacion de la carrera de mecatronica", "objetivo de la carrera de mecatronica",
+            "en que cuatrimestre se ve control en mecatronica", "mecatronica lleva mucha electronica",
+            "que necesito saber para entrar a mecatronica", "carrera de robotica", "materias de noveno de mecatronica",
+            "mecatronica ve sistemas embebidos", "temario de mecatronica", "ingenieria en mecatronica upq",
+            "en mecatronica se ve inteligencia artificial", "mecatronica que aprendo", "IM upq",
+            "asignaturas de la ingenieria mecatronica", "mecatronica cnc y robots industriales",
+            "que estudia un mecatronico", "carrera de automatizacion y robotica", "dame info de mecatronica",
+            "cuales son las materias de la carrera de mecatronica", "mecatronica perfil", "como es la carrera de mecatronica",
+            "mecatronica mision y vision",
+        ],
+    },
+    "carrera_itiid": {
+        "respuesta": (
+            "💻 **Ingeniería en Tecnologías de la Información e Innovación Digital (ITIID)** — 10 cuatrimestres · "
+            "TSU en **Desarrollo de Software Multiplataforma** (6.º)\n\n"
+            "- **Objetivo:** formar profesionales capaces de desarrollar soluciones integrales basadas en tecnologías de "
+            "vanguardia que optimicen los procesos y recursos del sector productivo.\n"
+            "- **Misión:** formación integral basada en competencias, pensamiento crítico, responsabilidad social, inclusión "
+            "y uso responsable de las tecnologías de la información.\n"
+            "- **Visión:** contribuir al desarrollo tecnológico regional y nacional por la excelencia y responsabilidad "
+            "profesional de sus egresados.\n"
+            "- **Perfil de ingreso:** manejo de dispositivos digitales, Lógica y Álgebra.\n"
+            "- **Perfil de egreso:** proponer, desarrollar e implementar soluciones integrales con herramientas de "
+            "vanguardia tecnológica para resolver problemáticas complejas.\n\n"
+            "**Mapa curricular** (además de " + INGLES + "):\n"
+            "- **1.º** Fundamentos Matemáticos, Fundamentos de Redes, Física, Fundamentos de Programación\n"
+            "- **2.º** Cálculo Diferencial, Conmutación y Enrutamiento de Redes, Probabilidad y Estadística, Programación Estructurada, Sistemas Operativos\n"
+            "- **3.º** Cálculo Integral, Calidad para el Diseño de Software, Bases de Datos, Programación Orientada a Objetos\n"
+            "- **4.º** Cálculo de Varias Variables, Aplicaciones Web, Estructura de Datos, Aplicaciones Móviles, Análisis y Diseño de Software\n"
+            "- **5.º** Ecuaciones Diferenciales, Web Orientada a Servicios, Bases de Datos Avanzadas, Estándares y Métricas de Software\n"
+            "- **6.º** Estadía (TSU en Desarrollo de Software Multiplataforma)\n"
+            "- **7.º** Formulación de Proyectos de Tecnología, Fundamentos de Inteligencia Artificial, Ética y Legislación en TI, Seguridad Informática, Optativa I\n"
+            "- **8.º** Electrónica Digital, Gestión de Proyectos, Programación para IA, Administración de Servidores, Informática Forense, Optativa II\n"
+            "- **9.º** Internet de las Cosas, Evaluación de Proyectos, Ciencia de Datos, Tecnologías Disruptivas, Optativa III\n"
+            "- **10.º** Estadía (Ingeniería en TI e Innovación Digital)\n\n"
+            "☎️ Dirección de carrera: ext. 337"
+        ),
+        "variantes": [
+            "que se ve en tecnologias de la informacion", "materias de itiid", "mapa curricular de itiid",
+            "plan de estudios de tecnologias de la informacion e innovacion digital", "tienen carrera de sistemas o software",
+            "ingenieria en tecnologias de la informacion e innovacion digital", "perfil de egreso de ingenieria en tecnologias de la informacion",
+            "mision de itiid", "vision de la carrera de tecnologias de la informacion", "perfil de ingreso de itiid",
+            "tsu en desarrollo de software multiplataforma", "carrera de programacion", "quiero ser programador que carrera estudio",
+            "hay carrera de desarrollo de software", "itiid que materias tiene", "en itiid se ve ciberseguridad",
+            "informatica forense en que carrera", "carrera de redes y programacion", "aplicaciones moviles y web en que carrera",
+            "ingenieria en sistemas computacionales", "que hace un ingeniero en tecnologias de la informacion",
+            "temario de ti e innovacion digital", "informacion de la carrera de itiid", "itiid upq",
+            "en itiid se ve inteligencia artificial", "materias de bases de datos en itiid", "carrera de computacion",
+            "de que trata innovacion digital", "objetivo de la carrera de tecnologias de la informacion",
+            "asignaturas de itiid", "dame info de tecnologias de la informacion", "como es la carrera de itiid",
+            "itiid mision y vision", "carrera de software upq", "que aprendo en tecnologias de la informacion",
+            "itiid optativas", "en que cuatrimestre se ve programacion orientada a objetos", "ingenieria en tic",
+            "carrera de informatica", "tecnologias de la informacion perfil",
+        ],
+    },
+    "carrera_automotriz": {
+        "respuesta": (
+            "🚗 **Ingeniería en Tecnología Automotriz (ITA)** — 10 cuatrimestres · TSU en **Tecnología Automotriz** (6.º)\n\n"
+            "- **Objetivo:** formar profesionistas competentes para desarrollar sistemas y componentes automotrices de "
+            "acuerdo al mercado, así como desarrollar, implementar y validar tecnología en sistemas automotrices.\n"
+            "- **Misión:** formar profesionistas en tecnología automotriz con pensamiento crítico, conciencia ciudadana, "
+            "liderazgo y vocación de servicio, capaces de generar, aplicar y difundir el conocimiento.\n"
+            "- **Visión:** ser la principal opción de los ingenieros en tecnología automotriz por su liderazgo y desarrollo tecnológico.\n"
+            "- **Perfil de ingreso:** Matemáticas, Física, Ofimática básica y Programación básica; pasión por los automóviles.\n"
+            "- **Perfil de egreso:** diseñar, analizar e impulsar el desarrollo tecnológico de productos, sistemas y "
+            "componentes de la industria automotriz, y validar nuevos sistemas.\n\n"
+            "**Mapa curricular** (además de " + INGLES + "):\n"
+            "- **1.º** Fundamentos Matemáticos, Álgebra Lineal, Fundamentos de Química, Sistemas Hidroneumáticos\n"
+            "- **2.º** Probabilidad y Estadística, Física, Tecnología de Materiales, Electrónica Analógica, Metrología y Normalización\n"
+            "- **3.º** Cálculo Diferencial, Dibujo para Ingeniería, Manufactura Asistida por Computadora, Electrónica Digital\n"
+            "- **4.º** Cálculo Integral, Dibujo Asistido por Computadora, Mecánica de Materiales, Automatización Automotriz, Seguridad e Higiene\n"
+            "- **5.º** Cálculo de Varias Variables, Fundamentos de Programación, Ecuaciones Diferenciales, Sistemas Mecánicos Automotrices\n"
+            "- **6.º** Estadía (TSU en Tecnología Automotriz)\n"
+            "- **7.º** Sistemas Termodinámicos, Sistemas de Producción Automotriz, Gestión de la Calidad Automotriz, Vibraciones\n"
+            "- **8.º** Innovación Automotriz, Mecánica de Fluidos, Planeación y Control de la Producción, Elementos de Máquinas, Autotrónica\n"
+            "- **9.º** Administración de Proyectos, Transferencia de Calor, Ingeniería Asistida por Computadora, Propulsión Automotriz, Transmisión de Potencia\n"
+            "- **10.º** Estadía (Ingeniería en Tecnología Automotriz)\n\n"
+            "☎️ Dirección de carrera: ext. 341"
+        ),
+        "variantes": [
+            "que se ve en automotriz", "materias de tecnologia automotriz", "mapa curricular de ingenieria automotriz",
+            "plan de estudios de tecnologia automotriz", "tienen ingenieria automotriz", "ingenieria en tecnologia automotriz",
+            "mision de la carrera automotriz", "vision de tecnologia automotriz", "perfil de egreso de automotriz",
+            "perfil de ingreso de automotriz", "tsu en tecnologia automotriz", "carrera de coches", "carrera de autos",
+            "me gustan los carros que carrera estudio", "que hace un ingeniero automotriz", "en automotriz se ve autotronica",
+            "en que carrera se ve propulsion automotriz", "temario de ingenieria automotriz", "informacion de la carrera automotriz",
+            "ita upq", "objetivo de la carrera de tecnologia automotriz", "asignaturas de automotriz",
+            "dame info de automotriz", "como es la carrera de tecnologia automotriz", "automotriz mision y vision",
+            "que aprendo en ingenieria automotriz", "automotriz lleva termodinamica", "carrera de diseño de vehiculos",
+            "en que cuatrimestre se ve mecanica de fluidos en automotriz", "materias de quinto de automotriz",
+            "ingenieria automotriz perfil", "quiero trabajar en la industria automotriz que estudio",
+            "carrera relacionada con motores", "automotriz que materias lleva", "ingenieria de autos",
+            "la carrera automotriz ve programacion", "automotriz sistemas de transmision", "carrera de mecanica automotriz",
+            "de que trata tecnologia automotriz", "informacion de ita",
+        ],
+    },
+    "carrera_idia": {
+        "respuesta": (
+            "📊 **Ingeniería en Datos e Inteligencia Artificial (IDIA)** — 10 cuatrimestres · TSU en **Ciencia de Datos** (6.º)\n\n"
+            "- **Objetivo:** formar profesionistas orientados a la recopilación, almacenamiento, procesamiento en tiempo "
+            "real y visualización de información con herramientas de IA y Ciencia de Datos para la toma de decisiones.\n"
+            "- **Misión:** formar profesionales capaces de manejar herramientas de inteligencia artificial y ciencia de "
+            "datos, vinculados al sector productivo mediante la investigación y la innovación.\n"
+            "- **Visión:** ser una carrera reconocida regional y nacionalmente por su excelencia profesional y la "
+            "trascendencia de sus egresados.\n"
+            "- **Perfil de ingreso:** Programación, ofimática básica, Estadística, Lógica matemática y Álgebra.\n"
+            "- **Perfil de egreso:** procesar datos masivos en tiempo real, crear modelos predictivos, de clasificación o "
+            "segmentación, gestionar algoritmos de IA y visualizar información con IA, IoT y Ciencia de Datos.\n\n"
+            "**Mapa curricular** (además de " + INGLES + "):\n"
+            "- **1.º** Fundamentos Matemáticos, Física, Fundamentos de Algoritmos, Introducción a la Ingeniería de Datos\n"
+            "- **2.º** Cálculo Diferencial, Programación, Probabilidad y Estadística, Matemáticas Discretas, Arquitectura de Computadoras y Servidores\n"
+            "- **3.º** Cálculo Integral, Estructura de Datos, Procesamiento de Datos, Modelos Estadísticos\n"
+            "- **4.º** Cálculo de Varias Variables, Herramientas de Visualización, Administración de Bases de Datos, Manejo Masivo de Datos, Centros de Datos\n"
+            "- **5.º** Ecuaciones Diferenciales, Seguridad en Bases de Datos, Minería de Datos, Protección de la Información\n"
+            "- **6.º** Estadía (TSU en Ciencia de Datos)\n"
+            "- **7.º** Cómputo en la Nube, Inteligencia Artificial I, Internet de las Cosas, Cómputo de Alto Rendimiento, Ingeniería de Software\n"
+            "- **8.º** Análisis de Redes Sociales, Ciberseguridad en la Nube, Inteligencia Artificial II, Ingeniería de Requerimientos, Sistemas Predictivos, Economía Digital\n"
+            "- **9.º** Tendencias en Ciencia de Datos, Inteligencia de Negocios, Aplicaciones de IA, Modelado de Información Visual, Gestión de Proyectos\n"
+            "- **10.º** Estadía (Ingeniería en Datos e IA)\n\n"
+            "☎️ Dirección de carrera: ext. 336"
+        ),
+        "variantes": [
+            "que se ve en datos e inteligencia artificial", "materias de idia", "mapa curricular de idia",
+            "plan de estudios de ingenieria en datos e inteligencia artificial", "tienen ingenieria en inteligencia artificial",
+            "ingenieria en datos e inteligencia artificial", "que materias lleva datos e inteligencia artificial",
+            "tienen carrera de datos", "mision de idia", "vision de la carrera de datos e ia", "perfil de egreso de idia",
+            "perfil de ingreso de datos e inteligencia artificial", "tsu en ciencia de datos", "carrera de ciencia de datos",
+            "carrera de inteligencia artificial", "quiero estudiar ia", "que hace un ingeniero en datos",
+            "en idia se ve machine learning", "mineria de datos en que carrera", "temario de datos e inteligencia artificial",
+            "informacion de la carrera de idia", "idia upq", "objetivo de la carrera de datos e ia",
+            "asignaturas de idia", "dame info de inteligencia artificial", "como es la carrera de datos",
+            "idia mision y vision", "que aprendo en datos e inteligencia artificial", "carrera de big data",
+            "en que cuatrimestre se ve inteligencia artificial i", "computo en la nube en que carrera",
+            "idia perfil", "carrera de analisis de datos", "ingenieria en ia", "datos e ia que materias tiene",
+            "carrera de ciencia de datos upq", "idia lleva estadistica", "carrera para trabajar con datos",
+            "materias de septimo de idia", "de que trata datos e inteligencia artificial",
+        ],
+    },
+    "carrera_manufactura": {
+        "respuesta": (
+            "🏭 **Ingeniería en Manufactura Avanzada (IMA)** *(antes Ingeniería en Tecnologías de Manufactura)* — "
+            "10 cuatrimestres · TSU en **Procesos de Fabricación** (6.º)\n\n"
+            "- **Objetivo:** atender las necesidades de los procesos de transformación de productos manufacturados mediante "
+            "la gestión de sistemas de manufactura, métodos de producción y proyectos tecnológicos.\n"
+            "- **Misión:** formar personas íntegras con enfoque en competencias que impulsen la competitividad global del "
+            "sector manufacturero, con alta vinculación con el sector productivo.\n"
+            "- **Visión:** ser la mejor opción educativa en ingeniería de manufactura en la región.\n"
+            "- **Perfil de ingreso:** Aritmética, Geometría y Trigonometría; capacidad de observación y abstracción.\n"
+            "- **Perfil de egreso:** diseñar productos enfocados a los procesos de fabricación, gestionar sistemas de "
+            "manufactura y de calidad, y planificar y mejorar métodos de producción.\n\n"
+            "**Mapa curricular** (además de " + INGLES + "):\n"
+            "- **1.º** Fundamentos Matemáticos, Seguridad, Higiene y Medio Ambiente, Química Básica, Metrología\n"
+            "- **2.º** Cálculo Diferencial, Física, Estudio del Trabajo, Costos de Producción, Probabilidad y Estadística\n"
+            "- **3.º** Cálculo Integral, Dibujo Industrial, Procesos de Fabricación I, Control de Calidad\n"
+            "- **4.º** Cálculo de Varias Variables, Dibujo para Ingeniería, Procesos de Fabricación II, Mantenimiento Industrial, Fundamentos de Mecánica\n"
+            "- **5.º** Ecuaciones Diferenciales, Manufactura Asistida por Computadora, Dimensiones y Tolerancias Geométricas, Electricidad y Electrónica Industrial\n"
+            "- **6.º** Estadía (TSU en Procesos de Fabricación)\n"
+            "- **7.º** Simulación de Procesos de Manufactura, Lean Six Sigma, Diseño del Producto, Neumática e Hidráulica, Lógica Digital\n"
+            "- **8.º** Sistemas Avanzados de la Calidad, Sistemas de Producción, Mecánica de Materiales, Manufactura Aditiva, PLC y Redes Industriales\n"
+            "- **9.º** Administración Financiera, Manufactura Flexible, Innovaciones de Manufactura, Ingeniería de Plásticos, Investigación de Operaciones\n"
+            "- **10.º** Estadía (Ingeniería en Manufactura Avanzada)\n\n"
+            "☎️ Dirección de carrera: ext. 319"
+        ),
+        "variantes": [
+            "que se ve en manufactura avanzada", "materias de manufactura avanzada", "mapa curricular de manufactura",
+            "plan de estudios de ingenieria en manufactura avanzada", "que es manufactura avanzada",
+            "ingenieria en manufactura avanzada", "mision de manufactura avanzada", "vision de la carrera de manufactura",
+            "perfil de egreso de manufactura", "perfil de ingreso de manufactura avanzada", "tsu en procesos de fabricacion",
+            "ingenieria en tecnologias de manufactura", "carrera de procesos de fabricacion", "que hace un ingeniero en manufactura",
+            "en manufactura se ve lean six sigma", "manufactura aditiva en que carrera", "temario de manufactura avanzada",
+            "informacion de la carrera de manufactura", "ima upq", "objetivo de la carrera de manufactura avanzada",
+            "asignaturas de manufactura", "dame info de manufactura avanzada", "como es la carrera de manufactura",
+            "manufactura mision y vision", "que aprendo en manufactura avanzada", "carrera de ingenieria industrial",
+            "carrera de produccion y calidad", "en que cuatrimestre se ve control de calidad en manufactura",
+            "manufactura perfil", "manufactura avanzada que materias lleva", "carrera de fabricacion de productos",
+            "manufactura lleva impresion 3d", "ingenieria de plasticos en que carrera", "materias de octavo de manufactura",
+            "de que trata manufactura avanzada", "quiero estudiar manufactura", "manufactura ve plc",
+            "carrera para trabajar en fabricas", "ingenieria de procesos industriales", "informacion de ima",
+        ],
+    },
+    "carrera_administracion": {
+        "respuesta": (
+            "📈 **Licenciatura en Administración (LA)** — 10 cuatrimestres · TSU en **Gestión del Capital Humano** (6.º)\n\n"
+            "- **Objetivo:** formar profesionistas con sólida base humanista y ética, capaces de planear, organizar, "
+            "integrar, dirigir y controlar organizaciones.\n"
+            "- **Misión:** formar administradores responsables con alto nivel académico, sólidas habilidades analíticas "
+            "y gerenciales, y altos valores profesionales.\n"
+            "- **Visión:** ser una carrera reconocida nacional e internacionalmente por el desempeño de sus egresados "
+            "(TSU y licenciatura) y su compromiso social.\n"
+            "- **Perfil de ingreso:** Matemáticas, Economía, Derecho e Historia; inclinación por el emprendimiento.\n"
+            "- **Perfil de egreso:** resolver problemas y tomar decisiones con base científica y matemática, comunicarse "
+            "en inglés (A1–A2) y dirigir con liderazgo, ética y habilidades gerenciales.\n\n"
+            "**Mapa curricular** (además de " + INGLES + "):\n"
+            "- **1.º** Fundamentos Matemáticos, Gestión del Capital Humano, Fundamentos de Administración, Marco Legal de las Organizaciones\n"
+            "- **2.º** Contabilidad I, Desarrollo del Capital Humano, Planeación Estratégica, Microeconomía, Derecho Corporativo\n"
+            "- **3.º** Probabilidad y Estadística, Contabilidad II, Fundamentos de Calidad, Macroeconomía\n"
+            "- **4.º** Fundamentos de Mercadotecnia, Análisis Financiero, Comportamiento Organizacional, Sueldos y Salarios I, Legislación Laboral\n"
+            "- **5.º** Integración del Capital Humano, Seguridad e Higiene Laboral, Desarrollo Organizacional, Sueldos y Salarios II\n"
+            "- **6.º** Estadía (TSU en Gestión del Capital Humano)\n"
+            "- **7.º** Mercadotecnia Estratégica, Tecnologías Aplicadas a los Negocios, Modelos de Negocios, Evaluación del Desempeño, Gestión de la Calidad\n"
+            "- **8.º** Dirección Estratégica, Investigación de Operaciones, Sistemas de Información, Emprendimiento Social, Administración de la Producción\n"
+            "- **9.º** Comercio y Logística Internacional, Consultoría Empresarial, Propiedad Intelectual, Innovación Sostenible, Talento Humano, Finanzas Corporativas\n"
+            "- **10.º** Estadía (Licenciatura en Administración)\n\n"
+            "☎️ Dirección de carrera: ext. 322"
+        ),
+        "variantes": [
+            "que se ve en administracion", "materias de administracion", "mapa curricular de administracion",
+            "plan de estudios de la licenciatura en administracion", "hay licenciatura en administracion",
+            "licenciatura en administracion", "mision de administracion", "vision de la carrera de administracion",
+            "perfil de egreso de administracion", "perfil de ingreso de administracion", "tsu en gestion del capital humano",
+            "carrera de recursos humanos", "que hace un licenciado en administracion", "en administracion se ve contabilidad",
+            "en que carrera se ve sueldos y salarios", "temario de administracion", "informacion de la licenciatura en administracion",
+            "objetivo de la licenciatura en administracion", "asignaturas de administracion", "dame info de administracion",
+            "como es la carrera de administracion", "administracion mision y vision", "que aprendo en administracion",
+            "carrera de administracion de empresas", "administracion de pymes", "en que cuatrimestre se ve mercadotecnia",
+            "administracion perfil", "administracion que materias lleva", "carrera de negocios y empresas",
+            "administracion lleva matematicas", "capital humano en que carrera", "materias de cuarto de administracion",
+            "de que trata la licenciatura en administracion", "quiero estudiar administracion", "carrera de gestion empresarial",
+            "administracion finanzas corporativas", "licenciatura para emprendedores", "lic en administracion upq",
+            "carrera de administracion y gestion", "en administracion se ve derecho",
+        ],
+    },
+    "carrera_comercio": {
+        "respuesta": (
+            "🌎 **Licenciatura en Comercio Internacional y Aduanas (LCIA)** — 10 cuatrimestres · TSU en "
+            "**Procesos Logísticos** (6.º)\n\n"
+            "- **Objetivo:** formar profesionales capaces de dirigir, asesorar y ejecutar estrategias gerenciales y de "
+            "negociación internacional, y de administrar procesos de exportación, importación, operaciones aduaneras y logística.\n"
+            "- **Misión:** formar líderes en Comercio Internacional y Aduanas con preparación ética y multidisciplinaria, "
+            "capaces de dirigir estrategias innovadoras en entornos globales.\n"
+            "- **Visión:** ser un programa líder nacional e internacional en la formación de profesionales en comercio "
+            "internacional y aduanas.\n"
+            "- **Perfil de ingreso:** Administración, Aritmética, Economía y Estadística.\n"
+            "- **Perfil de egreso:** dirigir y ejecutar estrategias administrativas, financieras y de mercadotecnia en "
+            "entornos multiculturales, como líder ético y transformacional.\n\n"
+            "**Mapa curricular** (además de " + INGLES + "):\n"
+            "- **1.º** Fundamentos Matemáticos, Negocios Internacionales, Introducción a la Logística, Normatividad del Comercio Internacional\n"
+            "- **2.º** Probabilidad y Estadística, Mercadotecnia, Economía, Sistema Armonizado y Merceología, Fundamentos de Administración\n"
+            "- **3.º** Contabilidad, Legislación Aplicada a los Negocios, Geografía Económica Internacional, Clasificación Arancelaria I\n"
+            "- **4.º** Contabilidad de Costos, Administración de la Producción, Infraestructura Logística, Comercialización Estratégica, Investigación de Mercados Internacionales\n"
+            "- **5.º** Finanzas Corporativas, Gestión de la Calidad, Cadena de Suministro, Financiamiento y Formas de Pago Internacional\n"
+            "- **6.º** Estadía (TSU en Procesos Logísticos)\n"
+            "- **7.º** Derecho Internacional, Comercio Sostenible, Investigación de Operaciones, Logística Internacional, Envase y Embalaje\n"
+            "- **8.º** Pedimentos y Legislación Aduanera I, Tratados Comerciales Internacionales, Protocolo de Negocios, Evaluación de Proyectos, Ecosistemas Digitales\n"
+            "- **9.º** Pedimentos y Legislación Aduanera II, Plan de Negocios de Exportación, Negociación Internacional, Trámites Aduanales, Consultoría\n"
+            "- **10.º** Estadía (Licenciatura en Comercio Internacional y Aduanas)\n\n"
+            "☎️ Dirección de carrera: ext. 324"
+        ),
+        "variantes": [
+            "que se ve en comercio internacional", "materias de comercio internacional y aduanas", "mapa curricular de comercio internacional",
+            "plan de estudios de comercio internacional y aduanas", "tienen comercio internacional",
+            "licenciatura en comercio internacional y aduanas", "mision de comercio internacional", "vision de la carrera de aduanas",
+            "perfil de egreso de comercio internacional", "perfil de ingreso de comercio internacional", "tsu en procesos logisticos",
+            "carrera de logistica", "carrera de aduanas", "que hace un licenciado en comercio internacional",
+            "en comercio internacional se ve pedimentos", "clasificacion arancelaria en que carrera", "temario de comercio internacional",
+            "informacion de la carrera de comercio internacional", "lcia upq", "objetivo de comercio internacional y aduanas",
+            "asignaturas de comercio internacional", "dame info de comercio internacional", "como es la carrera de aduanas",
+            "comercio internacional mision y vision", "que aprendo en comercio internacional", "carrera de negocios internacionales",
+            "importaciones y exportaciones que carrera", "en que cuatrimestre se ve logistica internacional",
+            "comercio internacional perfil", "comercio internacional que materias lleva", "carrera de comercio exterior",
+            "aduanas lleva tratados comerciales", "cadena de suministro en que carrera", "materias de octavo de comercio internacional",
+            "de que trata comercio internacional y aduanas", "quiero estudiar comercio internacional",
+            "carrera para trabajar en una aduana", "comercio internacional se ve derecho internacional", "informacion de lcia",
+            "licenciatura en negocios internacionales",
+        ],
+    },
+    "duracion_carrera": {
+        "respuesta": (
+            "⏱️ **Duración de las carreras** — todas las ingenierías y licenciaturas duran lo mismo: **10 cuatrimestres**, "
+            "aproximadamente **3 años y 4 meses** (se cursan 3 cuatrimestres por año: sep–dic, ene–abr y may–ago).\n\n"
+            "- **1.º – 3.º cuatrimestre:** primer ciclo de formación (≈ 1,575 h).\n"
+            "- **4.º – 5.º cuatrimestre** y **6.º: Estadía** en empresa → título de **Técnico Superior Universitario (TSU)**.\n"
+            "- **7.º – 9.º cuatrimestre:** tercer ciclo de formación.\n"
+            "- **10.º cuatrimestre: Estadía** en empresa → título de **Licenciatura / Ingeniería**.\n\n"
+            "Es decir, a mitad de la carrera ya obtienes un título de TSU. Las **maestrías** duran **6 cuatrimestres**."
+        ),
+        "variantes": [
+            "cuanto dura la carrera", "cuantos cuatrimestres son", "cuantos cuatrimestres dura una ingenieria",
+            "cuantos años dura la carrera", "que titulo intermedio dan", "que es el tsu", "que es el tecnico superior universitario",
+            "que titulo obtengo al sexto cuatrimestre", "titulo de tsu en la carrera", "duracion de las ingenierias",
+            "todas las carreras duran lo mismo", "en cuanto tiempo termino la licenciatura", "cuanto tiempo dura una carrera en la upq",
+            "cuanto dura el tsu en la upq", "cuantos semestres son", "la carrera es por semestres o cuatrimestres",
+            "cuantos cuatrimestres tiene un año", "cuando obtengo el tsu", "duracion de la licenciatura",
+            "en cuantos años me titulo", "cuantos ciclos de formacion hay", "cuantos cuatrimestres dura una licenciatura",
+            "son 3 años de carrera", "cuanto se tarda en terminar ingenieria", "cuanto dura la maestria vs la carrera",
+            "a la mitad de la carrera me dan titulo", "en que cuatrimestre me dan el tsu", "dan dos titulos",
+            "estructura de la carrera", "cuanto tiempo dura estudiar en la upq", "tiempo de duracion de la carrera",
+            "a los cuantos cuatrimestres soy tsu", "despues del tsu cuantos cuatrimestres faltan",
+            "es mas corta la carrera que en otras universidades", "cuatrimestres totales", "10 cuatrimestres",
+            "cuanto dura el tsu", "duracion del tecnico superior", "cuanto falta para terminar si voy en quinto",
+            "cuanto dura un cuatrimestre",
+        ],
+    },
+    "mapa_campus": {
+        "respuesta": (
+            "🗺️ **Mapa del campus UPQ**\n"
+            "- **Edificios académicos y laboratorios:** Edificio **A**, Edificio **B**, Edificio **C**, **CIDEA**, "
+            "**CAPTA**, **LT1** y el **Edificio de Talleres Cocurriculares (TCC)**.\n"
+            "- **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, "
+            "Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.\n"
+            "- **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.\n\n"
+            "**Ubicaciones conocidas:**\n"
+            "- Centro de Idiomas: planta alta del **Edificio A**.\n"
+            "- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.\n"
+            "- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.\n\n"
+            "Tu horario en el **SII** indica el edificio y salón de cada materia."
+        ),
+        "variantes": [
+            "donde estan los salones", "donde esta el edificio a", "mapa del campus", "edificios de la upq",
+            "donde queda el edificio c", "donde esta la cafeteria", "donde estan las canchas", "como encuentro mi salon",
+            "en que edificio son las clases", "que es el cidea", "donde esta capta", "donde esta el lt1",
+            "donde estan los talleres cocurriculares", "croquis de la universidad", "donde esta el estacionamiento",
+            "por que caseta entro", "donde esta la sala isoptica", "en que edificio esta el centro de idiomas",
+            "donde esta la oficina de servicios estudiantiles", "cuantos edificios hay", "distribucion del campus",
+            "donde esta el edificio b", "soy nuevo y no se donde esta mi salon", "donde estan las aulas",
+            "planta alta del edificio a", "ubicacion de los edificios", "como me muevo dentro del campus",
+            "donde esta la cancha de futbol", "donde estan los laboratorios", "que hay en el campus",
+            "donde esta la caseta 1", "salones de clase", "mapa de la upq", "en que edificio esta mi carrera",
+            "donde esta el salon de artes visuales", "plano de la universidad", "donde se encuentra la cafeteria principal",
+            "edificio de talleres", "como llego al edificio cidea", "donde estan las canchas de usos multiples",
+        ],
+    },
+    "biblioteca": {
+        "respuesta": (
+            "📚 **Servicios de Biblioteca** — Edificio Biblioteca · ext. 361\n"
+            "- **Salas:** puedes apartar/rentar una sala **firmando y anotando tu matrícula** en el registro.\n"
+            "- **Computadoras:** con el mismo proceso (firma + matrícula) puedes usar una computadora.\n"
+            "- **Libros:** también con firma + matrícula puedes solicitar libros del acervo.\n\n"
+            "Ten a la mano tu **matrícula** cuando vayas a pedir cualquier servicio."
+        ),
+        "variantes": [
+            "como rento una sala de la biblioteca", "biblioteca", "servicios de la biblioteca", "como pido un libro",
+            "prestamo de libros", "puedo usar una computadora en la biblioteca", "prestan computadoras",
+            "como aparto un cubiculo para estudiar", "sala de estudio en la biblioteca", "donde esta la biblioteca",
+            "que necesito para pedir un libro", "rentar sala para trabajar en equipo", "la biblioteca presta laptops",
+            "como saco un libro de la biblioteca", "uso de computadoras de la biblioteca", "necesito mi matricula para la biblioteca",
+            "prestamo de salas", "donde puedo estudiar en la upq", "hay computadoras para alumnos",
+            "quiero reservar una sala", "requisitos para usar la biblioteca", "como uso el acervo de la biblioteca",
+            "puedo llevarme un libro", "tengo que firmar para usar la computadora", "salas de la biblioteca para equipo",
+            "donde imprimo o uso compu", "biblioteca prestamo", "pedir libros prestados", "rentar computadora",
+            "apartar sala biblioteca", "libros de la carrera en la biblioteca", "como pido una sala",
+            "hay salas para estudiar en grupo", "computadoras disponibles en la universidad", "servicio de biblioteca upq",
+            "acervo bibliografico", "busco un libro de calculo", "la biblioteca pide credencial o matricula",
+            "consultar libros", "espacio para hacer tarea",
+        ],
+    },
+    "prestamo_material_deportivo": {
+        "respuesta": (
+            "🏀 **Préstamo de balones** — en **Servicios Estudiantiles** puedes pedir prestado un balón de "
+            "**fútbol soccer, voleibol, básquetbol o fútbol americano**.\n"
+            "- **Requisito:** dejar tu **credencial de estudiante** mientras lo usas; te la regresan al devolver el balón.\n"
+            "- Servicios Estudiantiles: exts. 352, 353 y 354.\n\n"
+            "Si buscas entrenar en equipo, revisa también los **talleres deportivos** (fútbol, básquetbol, voleibol, tochito flag…)."
+        ),
+        "variantes": [
+            "me prestan un balon", "como rento un balon de futbol", "prestamo de balones", "donde pido una pelota",
+            "prestan balon de basquetbol", "quiero un balon de voleibol", "balon de futbol americano",
+            "prestan material deportivo", "como pido una pelota para jugar", "rentar pelota de futbol",
+            "que necesito para que me presten un balon", "dejo mi credencial por el balon", "servicios estudiantiles presta balones",
+            "donde consigo un balon para jugar en la cancha", "prestamo de pelotas", "hay balones para alumnos",
+            "pedir balon de basket", "rentan balones de volley", "quiero jugar futbol donde pido balon",
+            "pelota de americano prestamo", "balon prestado", "como saco un balon", "me prestan una pelota de basquet",
+            "prestamo deportivo", "material para jugar en la upq", "renta de balones", "balones de voleibol prestamo",
+            "necesito un balon para la cancha", "piden credencial para el balon", "donde rentan pelotas",
+            "prestan balones en servicios estudiantiles", "quiero jugar basquet y no tengo balon",
+            "como consigo un balon de futbol soccer", "articulos deportivos prestamo", "pelota de futbol",
+            "balon de futbol", "pelota de voleibol", "pelota de basquetbol", "tienen balones de tochito",
+            "prestamo de equipo deportivo",
+        ],
+    },
+}
+
+INTENCIONES.update(NUEVAS_INTENCIONES)
+
 for _intencion, _extra in VARIANTES_EXTRA.items():
     INTENCIONES[_intencion]["variantes"].extend(_extra)
 

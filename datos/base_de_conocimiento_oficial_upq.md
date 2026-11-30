@@ -121,6 +121,14 @@
 
 ## Oferta Educativa: Licenciaturas e Ingenierías (7 Programas)
 
+### Duración y Estructura de las Carreras
+- **Todas las licenciaturas e ingenierías duran lo mismo:** **10 cuatrimestres** (cada cuatrimestre dura aproximadamente 4 meses; se cursan 3 por año: septiembre–diciembre, enero–abril y mayo–agosto), es decir, alrededor de **3 años y 4 meses**.
+- Se organizan en **3 ciclos de formación**: 1.º–3.º cuatrimestre, 4.º–6.º cuatrimestre y 7.º–10.º cuatrimestre.
+- **6.º cuatrimestre:** Estadía en empresa y título intermedio de **Técnico Superior Universitario (TSU)**.
+- **10.º cuatrimestre:** Estadía en empresa y título final de **Licenciatura / Ingeniería**.
+- **Inglés** se cursa en todas las carreras (Inglés I a Inglés VIII).
+- Los posgrados (maestrías) duran **6 cuatrimestres**.
+
 ### 1. Ingeniería en Mecatrónica (IM)
 - **Título intermedio (6.º cuatrimestre):** Técnico Superior Universitario (TSU) en Automatización.
 - **Título final (10.º cuatrimestre):** Licenciatura en Ingeniería Mecatrónica.
@@ -565,6 +573,18 @@
 2. Escribir el correo institucional (ej. `014001234@upq.edu.mx`) y enviar (revisar SPAM si no llega en 5 minutos).
 3. Abrir el correo de `sau@upq.mx` (asunto *"UPQ: Recuperar Clave Alumno"*), ingresar con matrícula y contraseña temporal, y cambiarla por una nueva de **mínimo 8 caracteres alfanuméricos**.
 - **Soporte:** `servicios.estudiantiles@upq.edu.mx` | Tel. (442) 101 9000 exts. 903, 945, 947 / 352, 353, 354.
+
+### Servicios de Biblioteca
+- **Ubicación:** Edificio Biblioteca (en el primer piso del mismo edificio está la Dirección de Vinculación).
+- **Préstamo de salas:** Se puede rentar/apartar una sala de la biblioteca **firmando y anotando tu matrícula** en el registro.
+- **Préstamo de computadoras:** Con el mismo proceso (firma + matrícula) se puede usar una computadora de la biblioteca.
+- **Préstamo de libros:** Con el mismo proceso (firma + matrícula) se pueden solicitar los libros del acervo.
+- **Contacto:** Biblioteca, ext. 361 (conmutador 442 101 9000).
+
+### Préstamo de Material Deportivo (Servicios Estudiantiles)
+- En **Servicios Estudiantiles** se puede rentar/pedir prestado un balón de **fútbol soccer, voleibol, básquetbol o fútbol americano**.
+- **Requisito:** dejar la **credencial de estudiante** mientras se usa el balón; se recupera al devolverlo.
+- **Contacto:** Servicios Estudiantiles, exts. 352, 353 y 354.
 
 ### Uso de Casilleros
 - **Vigencia:** Cuatrimestral.

@@ -31,9 +31,10 @@ CLASE_RECHAZO = config["clase_rechazo"]
 
 MENSAJE_FALLBACK = (
     "🤔 No estoy seguro de haber entendido tu pregunta. ¿Puedes reformularla con otras palabras?\n\n"
-    "Puedo ayudarte con: **carreras y posgrados, admisión, equivalencia, movilidad, becas, calendario escolar, "
-    "servicio social, estancias y estadías, formación dual y bolsa de trabajo, titulación, contraseña del SII, "
-    "casilleros, Centro de Idiomas, talleres, transporte escolar y directorio**.\n\n"
+    "Puedo ayudarte con: **carreras (mapa curricular, misión y visión de cada una), duración de las carreras, "
+    "posgrados, admisión, equivalencia, movilidad, becas, calendario escolar, servicio social, estancias y estadías, "
+    "formación dual y bolsa de trabajo, titulación, contraseña del SII, casilleros, biblioteca, préstamo de balones, "
+    "Centro de Idiomas, talleres, transporte escolar, mapa del campus y directorio**.\n\n"
     "También puedes consultar https://www.upq.mx o llamar al (442) 101 9000."
 )
 
@@ -81,7 +82,9 @@ demo = gr.ChatInterface(
         f"si la confianza es menor a {UMBRAL:.0%} te pediré reformular la pregunta."
     ),
     examples=[
-        "¿Qué carreras tiene la UPQ?",
+        "¿Qué materias se ven en Mecatrónica?",
+        "¿Cuánto dura la carrera?",
+        "¿Cómo aparto una sala en la biblioteca?",
         "¿Cuándo inicia el cuatrimestre enero-abril?",
         "¿Qué becas hay y qué promedio necesito?",
         "Olvidé mi contraseña del SII",

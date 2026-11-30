@@ -15,13 +15,13 @@ Asistente virtual que responde preguntas frecuentes sobre la **Universidad Polit
 
 | Algoritmo | F1-macro validación cruzada (5-fold) | F1-macro prueba | Accuracy prueba |
 |---|---|---|---|
-| **SVM lineal (elegido)** | **0.863 ± 0.020** | **0.888** | **0.886** |
-| Regresión Logística | 0.855 ± 0.021 | 0.887 | 0.886 |
-| Naive Bayes Multinomial | 0.841 ± 0.031 | 0.843 | 0.854 |
-| KNN (k=5, coseno) | 0.771 ± 0.040 | 0.812 | 0.822 |
+| **SVM lineal (elegido)** | **0.861 ± 0.024** | **0.892** | **0.890** |
+| Regresión Logística | 0.849 ± 0.028 | 0.874 | 0.872 |
+| Naive Bayes Multinomial | 0.829 ± 0.030 | 0.846 | 0.850 |
+| KNN (k=5, coseno) | 0.736 ± 0.008 | 0.794 | 0.799 |
 
-- Corpus: **925 preguntas**, **23 intenciones** (22 temas de la UPQ + `fuera_de_dominio`), 40–45 variantes por intención.
-- Fallback con umbral **τ = 0.40**: se responde ≈ 91 % de las preguntas válidas con ≈ 96 % de acierto, y se rechaza ≈ 80 % de las preguntas ajenas a la UPQ que el modelo nunca vio.
+- Corpus: **1,365 preguntas**, **34 intenciones** (33 temas de la UPQ, incluida una por cada carrera, + `fuera_de_dominio`), 40–45 variantes por intención.
+- Fallback con umbral **τ = 0.30**: se responde ≈ 92 % de las preguntas válidas con ≈ 94 % de acierto, y se rechaza ≈ 92 % de las preguntas ajenas a la UPQ que el modelo nunca vio.
 - Análisis completo (matrices de confusión, métricas por clase, análisis de errores y elección del umbral) en [`notebook_modelo_upq.ipynb`](notebook_modelo_upq.ipynb).
 
 ---
@@ -117,19 +117,23 @@ pregunta ──► limpiar_texto ──► TF-IDF ──► SVM calibrado ──
                                                                 │
                       ┌─────────────────────────────────────────┤
                       ▼                                         ▼
-        intención = fuera_de_dominio                confianza < 0.40 ?
-        o confianza < 0.40  ──► FALLBACK            no ──► respuesta oficial de la intención
+        intención = fuera_de_dominio                confianza < 0.30 ?
+        o confianza < 0.30  ──► FALLBACK            no ──► respuesta oficial de la intención
 ```
 
 1. **Corpus** (`datos/corpus_upq.csv`): cada fila es una forma de preguntar algo (`texto`), su etiqueta (`intencion`) y la respuesta oficial (`respuesta`), redactada a partir de `base_de_conocimiento_oficial_upq.md`.
 2. **Limpieza** (`preprocesamiento.py`): minúsculas, sin acentos, sin signos de puntuación y sin *stopwords* (se conservan los interrogativos *qué, cuándo, dónde…* porque distinguen intenciones).
 3. **Vectorización TF-IDF**: combinación de n-gramas de palabras (1-2) y de caracteres (2-5). Los de caracteres hacen al modelo robusto a faltas de ortografía (*"contrasena"*, *"kiero"*) y a variaciones de una palabra (*titulo / titularme*).
 4. **Clasificación**: SVM lineal (`LinearSVC`) envuelto en `CalibratedClassifierCV` para obtener probabilidades.
-5. **Fallback**: si el modelo predice `fuera_de_dominio` o su confianza es menor a 0.40, el chatbot pide reformular la pregunta en lugar de arriesgarse a dar información equivocada.
+5. **Fallback**: si el modelo predice `fuera_de_dominio` o su confianza es menor a 0.30, el chatbot pide reformular la pregunta en lugar de arriesgarse a dar información equivocada.
 
 ### Intenciones
 
-`saludo`, `despedida`, `contacto_ubicacion`, `directorio_extensiones`, `historia_identidad`, `mision_vision_valores`, `calendario_escolar`, `oferta_educativa`, `posgrados`, `admision_nuevo_ingreso`, `equivalencia_revalidacion`, `movilidad_nacional`, `becas`, `servicio_social`, `estancias_estadias`, `formacion_dual_bolsa_trabajo`, `titulacion`, `contrasena_sii`, `casilleros`, `centro_idiomas`, `talleres_cocurriculares`, `transporte_escolar`, `fuera_de_dominio`.
+- **Institucionales:** `saludo`, `despedida`, `contacto_ubicacion`, `directorio_extensiones`, `historia_identidad`, `mision_vision_valores`, `mapa_campus`.
+- **Oferta educativa:** `oferta_educativa`, `duracion_carrera`, `posgrados` y una intención por carrera con su misión, visión, perfiles y mapa curricular: `carrera_mecatronica`, `carrera_itiid`, `carrera_automotriz`, `carrera_idia`, `carrera_manufactura`, `carrera_administracion`, `carrera_comercio`.
+- **Ingreso y trámites:** `admision_nuevo_ingreso`, `equivalencia_revalidacion`, `movilidad_nacional`, `becas`, `calendario_escolar`, `servicio_social`, `estancias_estadias`, `formacion_dual_bolsa_trabajo`, `titulacion`, `contrasena_sii`.
+- **Servicios:** `casilleros`, `biblioteca`, `prestamo_material_deportivo`, `centro_idiomas`, `talleres_cocurriculares`, `transporte_escolar`.
+- **Rechazo:** `fuera_de_dominio`.
 
 ### ¿Por qué SVM?
 
