@@ -574,6 +574,10 @@
 3. Abrir el correo de `sau@upq.mx` (asunto *"UPQ: Recuperar Clave Alumno"*), ingresar con matrícula y contraseña temporal, y cambiarla por una nueva de **mínimo 8 caracteres alfanuméricos**.
 - **Soporte:** `servicios.estudiantiles@upq.edu.mx` | Tel. (442) 101 9000 exts. 903, 945, 947 / 352, 353, 354.
 
+### Horarios de Atención
+- **Oficinas de servicios** (Servicios Estudiantiles, Vinculación, etc.): cierran a las **17:00 hrs (5:00 p.m.)**.
+- **Biblioteca:** cierra a las **19:00 hrs (7:00 p.m.)**.
+
 ### Servicios de Biblioteca
 - **Ubicación:** Edificio Biblioteca (en el primer piso del mismo edificio está la Dirección de Vinculación).
 - **Préstamo de salas:** Se puede rentar/apartar una sala de la biblioteca **firmando y anotando tu matrícula** en el registro.

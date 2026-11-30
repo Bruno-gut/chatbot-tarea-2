@@ -15,13 +15,14 @@ Asistente virtual que responde preguntas frecuentes sobre la **Universidad Polit
 
 | Algoritmo | F1-macro validación cruzada (5-fold) | F1-macro prueba | Accuracy prueba |
 |---|---|---|---|
-| **SVM lineal (elegido)** | **0.861 ± 0.024** | **0.892** | **0.890** |
-| Regresión Logística | 0.849 ± 0.028 | 0.874 | 0.872 |
-| Naive Bayes Multinomial | 0.829 ± 0.030 | 0.846 | 0.850 |
-| KNN (k=5, coseno) | 0.736 ± 0.008 | 0.794 | 0.799 |
+| **SVM lineal (elegido)** | **0.841 ± 0.011** | **0.882** | **0.883** |
+| Regresión Logística | 0.833 ± 0.013 | 0.882 | 0.883 |
+| Naive Bayes Multinomial | 0.811 ± 0.006 | 0.833 | 0.836 |
+| KNN (k=5, coseno) | 0.729 ± 0.024 | 0.762 | 0.765 |
 
-- Corpus: **1,365 preguntas**, **34 intenciones** (33 temas de la UPQ, incluida una por cada carrera, + `fuera_de_dominio`), 40–45 variantes por intención.
-- Fallback con umbral **τ = 0.30**: se responde ≈ 92 % de las preguntas válidas con ≈ 94 % de acierto, y se rechaza ≈ 92 % de las preguntas ajenas a la UPQ que el modelo nunca vio.
+- Corpus: **1,405 preguntas**, **35 intenciones** (34 temas de la UPQ, incluida una por cada carrera, + `fuera_de_dominio`), 40–45 variantes por intención.
+- Fallback con umbral **τ = 0.30**: se responde ≈ 92 % de las preguntas válidas con ≈ 93 % de acierto, y se rechaza ≈ 84 % de las preguntas ajenas a la UPQ que el modelo nunca vio.
+- **Diálogo de varios turnos** para transporte y talleres: el bot pregunta qué ruta o qué tipo de taller (deportivo/cultural) te interesa y luego desglosa paradas u horarios.
 - Análisis completo (matrices de confusión, métricas por clase, análisis de errores y elección del umbral) en [`notebook_modelo_upq.ipynb`](notebook_modelo_upq.ipynb).
 
 ---
@@ -33,6 +34,7 @@ chatbot-tarea-2/
 ├── app.py                       # Interfaz de chat (Gradio): carga el modelo, aplica fallback y responde
 ├── entrenar.py                  # Script de entrenamiento: compara 4 modelos y exporta los .pkl
 ├── preprocesamiento.py          # Limpieza de texto compartida por notebook, entrenamiento y app
+├── dialogo.py                   # Preguntas de seguimiento y horarios de rutas y talleres
 ├── notebook_modelo_upq.ipynb    # Ciclo de vida completo del modelo, documentado y con resultados
 ├── requirements.txt
 ├── datos/
@@ -126,13 +128,19 @@ pregunta ──► limpiar_texto ──► TF-IDF ──► SVM calibrado ──
 3. **Vectorización TF-IDF**: combinación de n-gramas de palabras (1-2) y de caracteres (2-5). Los de caracteres hacen al modelo robusto a faltas de ortografía (*"contrasena"*, *"kiero"*) y a variaciones de una palabra (*titulo / titularme*).
 4. **Clasificación**: SVM lineal (`LinearSVC`) envuelto en `CalibratedClassifierCV` para obtener probabilidades.
 5. **Fallback**: si el modelo predice `fuera_de_dominio` o su confianza es menor a 0.30, el chatbot pide reformular la pregunta en lugar de arriesgarse a dar información equivocada.
+6. **Diálogo (rutas y talleres)**: cuando la intención es `transporte_escolar` o `talleres_cocurriculares`, `dialogo.py` busca en la pregunta la ruta (número, nombre o parada, ej. *"plaza del sol"* → Ruta 04) o el taller (*"yoga"*, *"deportivos"*). Si lo encuentra, muestra directamente la tabla de horarios; si no, pregunta *"¿Qué ruta te interesa?"* o *"¿deportivos o culturales?"* y, con la siguiente respuesta del usuario (*"la 2"*, *"culturales"*), desglosa los horarios. El modelo de ML decide el **tema**; el diálogo resuelve el **detalle**.
+
+```
+Usuario: ¿hay transporte escolar?     Bot: Hay 6 rutas… ¿Qué ruta te interesa?
+Usuario: la 2                          Bot: Ruta 02 – Pedro Escobedo (tabla de 14 paradas con horario matutino y vespertino)
+```
 
 ### Intenciones
 
 - **Institucionales:** `saludo`, `despedida`, `contacto_ubicacion`, `directorio_extensiones`, `historia_identidad`, `mision_vision_valores`, `mapa_campus`.
 - **Oferta educativa:** `oferta_educativa`, `duracion_carrera`, `posgrados` y una intención por carrera con su misión, visión, perfiles y mapa curricular: `carrera_mecatronica`, `carrera_itiid`, `carrera_automotriz`, `carrera_idia`, `carrera_manufactura`, `carrera_administracion`, `carrera_comercio`.
 - **Ingreso y trámites:** `admision_nuevo_ingreso`, `equivalencia_revalidacion`, `movilidad_nacional`, `becas`, `calendario_escolar`, `servicio_social`, `estancias_estadias`, `formacion_dual_bolsa_trabajo`, `titulacion`, `contrasena_sii`.
-- **Servicios:** `casilleros`, `biblioteca`, `prestamo_material_deportivo`, `centro_idiomas`, `talleres_cocurriculares`, `transporte_escolar`.
+- **Servicios:** `casilleros`, `biblioteca`, `horarios_atencion`, `prestamo_material_deportivo`, `centro_idiomas`, `talleres_cocurriculares`, `transporte_escolar`.
 - **Rechazo:** `fuera_de_dominio`.
 
 ### ¿Por qué SVM?

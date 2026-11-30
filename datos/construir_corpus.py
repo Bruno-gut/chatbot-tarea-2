@@ -14,9 +14,15 @@ Salida:
     datos/corpus_upq.csv  con columnas: texto, intencion, respuesta
 """
 
+import sys
 from pathlib import Path
 
 import pandas as pd
+
+# Las intenciones con diálogo (transporte y talleres) usan como respuesta la
+# pregunta de seguimiento definida en dialogo.py, para no duplicar textos.
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from dialogo import PREGUNTA_RUTA, PREGUNTA_TALLER  # noqa: E402
 
 INTENCIONES = {
     # ------------------------------------------------------------------ #
@@ -496,15 +502,8 @@ INTENCIONES = {
     },
     # ------------------------------------------------------------------ #
     "talleres_cocurriculares": {
-        "respuesta": (
-            "⚽🎨 **Talleres cocurriculares (sep–dic 2026)**\n"
-            "- **Deportivos:** Ajedrez (Anexos de Cafetería), Basquetbol y Voleibol (Canchas de Usos Múltiples), Futbol y "
-            "Tochito Flag (Cancha de Futbol Soccer), Taekwondo (Salón 2 TCC).\n"
-            "- **Culturales:** Baile de Salón, Folclore y Jazz (Salones 3 y 4 TCC), Batería (Sala 3-D), Coro, Piano y "
-            "Producción Musical (Sala Isóptica Edif. C), Dibujo y Fotografía (Salón de Artes Visuales LT1), Yoga (Salón 2 TCC).\n"
-            "- **Horarios:** principalmente de **13:00 a 16:00 h**, de lunes a viernes, en bloques de una hora.\n"
-            "- Informes: Cultura y Deporte, ext. 372."
-        ),
+        # Respuesta = pregunta de seguimiento; el detalle (horarios) lo da dialogo.py
+        "respuesta": PREGUNTA_TALLER,
         "variantes": [
             "que talleres hay", "talleres deportivos", "talleres culturales", "hay equipo de futbol",
             "horario de basquetbol", "donde es el taller de ajedrez", "tienen taekwondo", "clases de yoga en la upq",
@@ -517,17 +516,8 @@ INTENCIONES = {
     },
     # ------------------------------------------------------------------ #
     "transporte_escolar": {
-        "respuesta": (
-            "🚍 **Transporte escolar \"El Pollo\" (SD 2026)** — 6 rutas, llegada a la UPQ ≈ **06:30–06:35 h** (matutino) "
-            "y **13:30–13:35 h** (vespertino).\n"
-            "- **Ruta 01 – Av. de la Luz:** sale 05:40 (Gasolinera Mobil, Prol. Bernardo Quintana).\n"
-            "- **Ruta 02 – Pedro Escobedo:** sale 05:45 (La Ermita, El Sauz) pasando por La Lira, La Venta y San Fandila.\n"
-            "- **Ruta 03 – Paseo Constituyentes:** sale 05:50 (Tec Milenio, Libramiento Sur Poniente).\n"
-            "- **Ruta 04 – Prol. Bernardo Quintana:** sale 05:45 (Wal-Mart Geovillas).\n"
-            "- **Ruta 05 – Pie de la Cuesta:** sale 05:40 (Paseos del Pedregal). *Puede cambiar por obra en el puente de las vías.*\n"
-            "- **Ruta 06 – Blvd. de las Américas:** sale 05:45 (Misión Mariana).\n"
-            "Pregunta en Servicios Estudiantiles por el detalle de paradas."
-        ),
+        # Respuesta = pregunta de seguimiento; el detalle (paradas y horarios) lo da dialogo.py
+        "respuesta": PREGUNTA_RUTA,
         "variantes": [
             "hay transporte escolar", "rutas del camion de la upq", "a que hora pasa el pollo", "transporte el pollo",
             "ruta de pedro escobedo", "horario del autobus escolar", "paradas de la ruta 1", "camion de bernardo quintana",
@@ -1095,7 +1085,8 @@ NUEVAS_INTENCIONES = {
             "📚 **Servicios de Biblioteca** — Edificio Biblioteca · ext. 361\n"
             "- **Salas:** puedes apartar/rentar una sala **firmando y anotando tu matrícula** en el registro.\n"
             "- **Computadoras:** con el mismo proceso (firma + matrícula) puedes usar una computadora.\n"
-            "- **Libros:** también con firma + matrícula puedes solicitar libros del acervo.\n\n"
+            "- **Libros:** también con firma + matrícula puedes solicitar libros del acervo.\n"
+            "- **Horario:** la biblioteca cierra a las **7:00 p.m.**\n\n"
             "Ten a la mano tu **matrícula** cuando vayas a pedir cualquier servicio."
         ),
         "variantes": [
@@ -1112,6 +1103,32 @@ NUEVAS_INTENCIONES = {
             "hay salas para estudiar en grupo", "computadoras disponibles en la universidad", "servicio de biblioteca upq",
             "acervo bibliografico", "busco un libro de calculo", "la biblioteca pide credencial o matricula",
             "consultar libros", "espacio para hacer tarea",
+        ],
+    },
+    "horarios_atencion": {
+        "respuesta": (
+            "🕔 **Horarios de atención**\n"
+            "- **Oficinas de servicios** (Servicios Estudiantiles, Vinculación, etc.): cierran a las **5:00 p.m.** "
+            "(Vinculación atiende de 8:00 a.m. a 5:00 p.m.).\n"
+            "- **Biblioteca:** cierra a las **7:00 p.m.**\n\n"
+            "Si vas a hacer un trámite, llega con tiempo antes del cierre. Conmutador: (442) 101 9000."
+        ),
+        "variantes": [
+            "a que hora cierra servicios estudiantiles", "a que hora cierra la biblioteca", "horario de la biblioteca",
+            "horario de atencion de las oficinas", "hasta que hora atienden en servicios escolares",
+            "a que hora cierran las oficinas", "horario de servicios estudiantiles", "la biblioteca abre en la tarde",
+            "hasta que hora esta abierta la biblioteca", "a que hora cierra vinculacion", "horario de oficinas de la upq",
+            "puedo ir a hacer un tramite a las 6", "a que hora puedo ir a servicios estudiantiles",
+            "la biblioteca cierra a las 7", "las oficinas cierran a las 5", "hasta que hora puedo estudiar en la biblioteca",
+            "horarios de atencion", "a que hora salen los de servicios estudiantiles", "a que hora abre y cierra vinculacion",
+            "atienden despues de las 5", "a que hora cierra la oficina de servicios", "horario para hacer tramites",
+            "si llego a las 6 sigue abierta la biblioteca", "horario de cierre de la biblioteca",
+            "cual es el horario de las oficinas administrativas", "hasta que hora puedo pedir un libro",
+            "a que hora cierran", "horario de atencion a alumnos", "oficinas abiertas en la tarde",
+            "hasta cuando atienden", "la biblioteca esta abierta en la noche", "horario de servicios escolares",
+            "a que hora termina la atencion en ventanilla", "a que hora puedo entregar documentos",
+            "horario de oficina", "cierran a las cinco", "biblioteca hasta las 7", "que horario tiene la biblioteca",
+            "horario del area de servicios", "hasta que hora abren las oficinas de servicios",
         ],
     },
     "prestamo_material_deportivo": {
