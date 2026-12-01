@@ -677,8 +677,8 @@ La UPQ cuenta con los siguientes equipos/grupos representativos:
 
 ---
 
-## Asistente Virtual PolIA
-- El asistente virtual de la UPQ se llama **PolIA**.
+## Asistente Virtual Pol-IA
+- El asistente virtual de la UPQ se llama **Pol-IA**.
 - **Origen del nombre:** está inspirado en **Poli**, una de las mascotas institucionales (los cardenales Polo y Poli), combinado con **IA** (inteligencia artificial).
 
 ---

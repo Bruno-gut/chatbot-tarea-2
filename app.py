@@ -1,5 +1,5 @@
 """
-PolIA — interfaz de chat del asistente virtual de la UPQ (Gradio).
+Pol-IA — interfaz de chat del asistente virtual de la UPQ (Gradio).
 
 Este script NO entrena nada: solo
   1. carga el modelo y el vectorizador ya entrenados (modelos/*.pkl),
@@ -12,6 +12,7 @@ Ejecutar:
     python app.py        ->  abre http://127.0.0.1:7860
 """
 
+import base64
 import json
 from pathlib import Path
 
@@ -101,32 +102,38 @@ def chat(mensaje: str, historial: list):
 
 
 # --------------------------------------------------------------------------- #
-# Interfaz: PolIA, con detalles en rojo (color institucional de la UPQ)
+# Interfaz: Pol-IA, con detalles en rojo (color institucional de la UPQ)
 # --------------------------------------------------------------------------- #
 ROJO_UPQ = "#B5121B"
 
 CSS = f"""
-#encabezado {{ border-left: 6px solid {ROJO_UPQ}; padding: 6px 0 6px 16px; margin-bottom: 4px; }}
+#encabezado {{ display: flex; align-items: center; gap: 18px; border-left: 6px solid {ROJO_UPQ};
+               padding: 6px 0 6px 16px; margin-bottom: 4px; }}
+#encabezado img {{ width: 84px; height: 84px; flex-shrink: 0; border-radius: 50%; object-fit: cover; }}
 #encabezado h1 {{ color: {ROJO_UPQ}; font-size: 2.1rem; font-weight: 800; margin: 0; letter-spacing: .5px; }}
 #encabezado h1 span {{ color: inherit; opacity: .55; font-weight: 700; }}
 #encabezado p {{ margin: 4px 0 0; opacity: .85; }}
-#encabezado .nota {{ font-size: .85rem; opacity: .65; }}
 .bot strong, .bot b {{ color: {ROJO_UPQ}; }}
 .bot table th {{ background: {ROJO_UPQ} !important; color: #fff !important; }}
 .dark .bot strong, .dark .bot b {{ color: #ff6b72; }}
 footer {{ display: none !important; }}
 """
 
+# El logo se incrusta en base64 para no depender de permisos de archivos del servidor de Gradio
+RUTA_LOGO = Path(__file__).resolve().parent / "assets" / "logo_upq.png"
+LOGO_B64 = base64.b64encode(RUTA_LOGO.read_bytes()).decode("ascii")
+
 ENCABEZADO = f"""
 <div id="encabezado">
-  <h1>PolIA <span>· UPQ</span></h1>
-  <p>Asistente virtual de la <b style="color:{ROJO_UPQ}">Universidad Politécnica de Querétaro</b>.</p>
-  <p class="nota">Clasificador supervisado (TF-IDF + SVM lineal) ejecutado localmente. Si la confianza es menor a
-  {UMBRAL:.0%}, te pediré reformular la pregunta.</p>
+  <img src="data:image/png;base64,{LOGO_B64}" alt="Logo UPQ">
+  <div>
+    <h1>Pol-IA <span>· UPQ</span></h1>
+    <p>Asistente virtual de la <b style="color:{ROJO_UPQ}">Universidad Politécnica de Querétaro</b>.</p>
+  </div>
 </div>
 """
 
-with gr.Blocks(title="PolIA · Asistente UPQ", fill_height=True) as demo:
+with gr.Blocks(title="Pol-IA · Asistente UPQ", fill_height=True) as demo:
     gr.HTML(ENCABEZADO)
     gr.ChatInterface(
         fn=chat,
@@ -138,10 +145,10 @@ with gr.Blocks(title="PolIA · Asistente UPQ", fill_height=True) as demo:
             "¿Cómo tramito el seguro facultativo?",
             "¿Qué equipos representativos hay?",
             "Olvidé mi contraseña del SII",
-            "¿Por qué te llamas PolIA?",
+            "¿Por qué te llamas Pol-IA?",
             "¿Dónde está el salón B-102?",
         ],
-        chatbot=gr.Chatbot(height=540, placeholder="Hola, soy **PolIA**. Escribe tu pregunta sobre la UPQ."),
+        chatbot=gr.Chatbot(height=540, placeholder="Hola, soy **Pol-IA**. Escribe tu pregunta sobre la UPQ."),
         textbox=gr.Textbox(placeholder="Ej. ¿Cómo hago mi servicio social?", submit_btn=True),
     )
 

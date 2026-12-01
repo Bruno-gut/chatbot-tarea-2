@@ -1,8 +1,8 @@
-# PolIA — Asistente virtual de la UPQ con aprendizaje supervisado
+# Pol-IA — Asistente virtual de la UPQ con aprendizaje supervisado
 
-**PolIA** es un asistente virtual que responde preguntas frecuentes sobre la **Universidad Politécnica de Querétaro (UPQ)** usando un modelo de **aprendizaje supervisado** entrenado y ejecutado **localmente** (TF-IDF + SVM lineal con scikit-learn). No se usa ninguna API comercial ni servicio en la nube.
+**Pol-IA** es un asistente virtual que responde preguntas frecuentes sobre la **Universidad Politécnica de Querétaro (UPQ)** usando un modelo de **aprendizaje supervisado** entrenado y ejecutado **localmente** (TF-IDF + SVM lineal con scikit-learn). No se usa ninguna API comercial ni servicio en la nube.
 
-El nombre **PolIA** está inspirado en **Poli**, una de las mascotas de la UPQ (los cardenales Polo y Poli), combinado con **IA** (inteligencia artificial). La interfaz usa detalles en rojo, el color institucional.
+El nombre **Pol-IA** está inspirado en **Poli**, una de las mascotas de la UPQ (los cardenales Polo y Poli), combinado con **IA** (inteligencia artificial). La interfaz usa detalles en rojo, el color institucional.
 
 **Tarea especial 2/2 · FIA**
 
@@ -17,13 +17,13 @@ El nombre **PolIA** está inspirado en **Poli**, una de las mascotas de la UPQ (
 
 | Algoritmo | F1-macro validación cruzada (5-fold) | F1-macro prueba | Accuracy prueba |
 |---|---|---|---|
-| **SVM lineal (elegido)** | **0.793 ± 0.024** | **0.828** | **0.828** |
-| Regresión Logística | 0.794 ± 0.018 | 0.814 | 0.818 |
-| Naive Bayes Multinomial | 0.775 ± 0.010 | 0.784 | 0.790 |
-| KNN (k=5, coseno) | 0.677 ± 0.026 | 0.716 | 0.723 |
+| **SVM lineal (elegido)** | **0.790 ± 0.007** | **0.819** | **0.816** |
+| Regresión Logística | 0.789 ± 0.007 | 0.817 | 0.818 |
+| Naive Bayes Multinomial | 0.771 ± 0.014 | 0.776 | 0.788 |
+| KNN (k=5, coseno) | 0.703 ± 0.016 | 0.690 | 0.701 |
 
-- Corpus: **1,949 preguntas**, **48 intenciones** (47 temas de la UPQ, incluida una por cada carrera, + `fuera_de_dominio`), 40–50 variantes por intención. SVM y Regresión Logística empatan en validación cruzada; el SVM gana en prueba.
-- Fallback con umbral **τ = 0.40**: se responde ≈ 86 % de las preguntas válidas con ≈ 92 % de acierto, y se rechaza ≈ 80 % de las preguntas ajenas a la UPQ que el modelo nunca vio.
+- Corpus: **1,955 preguntas**, **48 intenciones** (47 temas de la UPQ, incluida una por cada carrera, + `fuera_de_dominio`), 40–50 variantes por intención. SVM y Regresión Logística empatan en validación cruzada; el SVM gana en prueba.
+- Fallback con umbral **τ = 0.40**: se responde ≈ 82 % de las preguntas válidas con ≈ 92 % de acierto, y se rechaza ≈ 92 % de las preguntas ajenas a la UPQ que el modelo nunca vio.
 - **Diálogo de varios turnos** para transporte y talleres: el bot pregunta qué ruta o qué tipo de taller (deportivo/cultural) te interesa y luego desglosa paradas u horarios.
 - Análisis completo (matrices de confusión, métricas por clase, análisis de errores y elección del umbral) en [`notebook_modelo_upq.ipynb`](notebook_modelo_upq.ipynb).
 
@@ -40,6 +40,7 @@ chatbot-tarea-2/
 ├── croquis.py                   # Croquis del campus 28x28 (matplotlib) y búsqueda de salones
 ├── notebook_modelo_upq.ipynb    # Ciclo de vida completo del modelo, documentado y con resultados
 ├── requirements.txt
+├── assets/logo_upq.png          # Logo de la UPQ que se muestra en el encabezado
 ├── datos/
 │   ├── base_de_conocimiento_oficial_upq.md   # Información oficial de la UPQ (fuente)
 │   ├── guia_costos_y_manual_sii_upq.md       # Catálogo de cuotas, seguro facultativo y manual del SII (fuente)
@@ -112,7 +113,7 @@ Ejecuta todas las celdas (*Run → Run All Cells*). La última sección guarda `
 python app.py
 ```
 
-Abre en el navegador **http://127.0.0.1:7860** y escribe tu pregunta a PolIA. Debajo de cada respuesta se muestra la intención detectada y la confianza del modelo.
+Abre en el navegador **http://127.0.0.1:7860** y escribe tu pregunta a Pol-IA. Debajo de cada respuesta se muestra la intención detectada y la confianza del modelo.
 
 ---
 
@@ -141,7 +142,7 @@ Usuario: la 2                          Bot: Ruta 02 – Pedro Escobedo (tabla de
 
 ### Croquis del campus (imagen 28 x 28)
 
-`croquis.py` representa el campus como una matriz de **28 x 28 píxeles** (fondo negro, edificios en blanco) y la dibuja con **matplotlib**. Cuando preguntas por un edificio, un laboratorio o un salón, PolIA responde con el texto y la imagen, con el edificio **resaltado en amarillo**.
+`croquis.py` representa el campus como una matriz de **28 x 28 píxeles** (fondo negro, edificios en blanco) y la dibuja con **matplotlib**. Cuando preguntas por un edificio, un laboratorio o un salón, Pol-IA responde con el texto y la imagen, con el edificio **resaltado en amarillo**.
 
 - **Códigos de salón:** `<EDIFICIO>-<PLANTA><SALÓN>`. Edificio: LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA); planta: 1 = baja, 2 = alta; luego dos dígitos del salón. Ej. **B-102** = Edificio B, planta baja, salón 02.
 - **Lugares:** salas isópticas y salones de cómputo (B y C), laboratorio de redes (C), talleres de Automotriz (CIDEA y CAPTA), sala 3D y laboratorios de Manufactura (LT1), Centro de Idiomas (A).

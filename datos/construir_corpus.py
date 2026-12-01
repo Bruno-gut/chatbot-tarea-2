@@ -28,7 +28,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "saludo": {
         "respuesta": (
-            "¡Hola! Soy **PolIA**, el asistente virtual de la **Universidad Politécnica de Querétaro (UPQ)**.\n\n"
+            "¡Hola! Soy **Pol-IA**, el asistente virtual de la **Universidad Politécnica de Querétaro (UPQ)**.\n\n"
             "Puedo ayudarte con: carreras, admisión, becas, costos, calendario escolar, servicio social, "
             "estancias y estadías, titulación, seguro facultativo, uso del SII, Centro de Idiomas, talleres, "
             "equipos representativos, transporte escolar, biblioteca y más. ¿Qué te gustaría saber?"
@@ -36,7 +36,7 @@ INTENCIONES = {
         "variantes": [
             "hola", "hola buenos dias", "buenas tardes", "buenas noches", "hey que tal",
             "que onda", "holi", "saludos", "buen dia", "hola como estas",
-            "hola necesito ayuda", "hola bot", "oye me puedes ayudar", "hola polia",
+            "hola necesito ayuda", "hola bot", "oye me puedes ayudar", "hola polia", "hola pol-ia",
             "que puedes hacer", "en que me puedes ayudar", "que tipo de preguntas respondes",
             "hola asistente de la upq", "hello", "hi", "buenas", "hola que tal estas",
             "hola me ayudas con una duda", "ayuda por favor", "hola tengo una pregunta",
@@ -1171,13 +1171,13 @@ NUEVAS_INTENCIONES = {
 INTENCIONES.update(NUEVAS_INTENCIONES)
 
 # ---------------------------------------------------------------------- #
-# ITERACIÓN 4: identidad del asistente (PolIA), equipos representativos y
+# ITERACIÓN 4: identidad del asistente (Pol-IA), equipos representativos y
 # la guía de costos / manual del SII (datos/guia_costos_y_manual_sii_upq.md)
 # ---------------------------------------------------------------------- #
 NUEVAS_INTENCIONES_4 = {
     "sobre_polia": {
         "respuesta": (
-            "Me llamo **PolIA**, el asistente virtual de la UPQ.\n\n"
+            "Me llamo **Pol-IA**, el asistente virtual de la UPQ.\n\n"
             "Mi nombre está inspirado en **Poli**, una de las mascotas de la universidad (los cardenales **Polo y Poli**), "
             "combinado con **IA** de *inteligencia artificial*.\n\n"
             "Funciono con un modelo de aprendizaje supervisado (TF-IDF + SVM) que se ejecuta localmente y clasifica tu "
@@ -1194,6 +1194,8 @@ NUEVAS_INTENCIONES_4 = {
             "eres el chatbot de la upq", "origen de tu nombre", "significado de polia", "eres poli",
             "por que tu nombre tiene ia", "como sabes las respuestas", "de donde sacas la informacion",
             "eres humano", "nombre del chatbot", "que es polia",
+            "por que te llamas pol-ia", "que significa pol-ia", "quien es pol-ia", "de donde sale el nombre pol-ia",
+            "pol ia que significa",
         ],
     },
     "equipos_representativos": {
