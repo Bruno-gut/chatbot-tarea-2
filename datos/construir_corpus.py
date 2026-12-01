@@ -28,15 +28,15 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "saludo": {
         "respuesta": (
-            "¡Hola! 👋 Soy el asistente virtual de la **Universidad Politécnica de Querétaro (UPQ)**.\n\n"
-            "Puedo ayudarte con: oferta educativa, admisión, becas, calendario escolar, servicio social, "
-            "estancias y estadías, titulación, Centro de Idiomas, talleres, transporte escolar, "
-            "contraseña del SII, casilleros y directorio. ¿Qué te gustaría saber?"
+            "¡Hola! Soy **PolIA**, el asistente virtual de la **Universidad Politécnica de Querétaro (UPQ)**.\n\n"
+            "Puedo ayudarte con: carreras, admisión, becas, costos, calendario escolar, servicio social, "
+            "estancias y estadías, titulación, seguro facultativo, uso del SII, Centro de Idiomas, talleres, "
+            "equipos representativos, transporte escolar, biblioteca y más. ¿Qué te gustaría saber?"
         ),
         "variantes": [
             "hola", "hola buenos dias", "buenas tardes", "buenas noches", "hey que tal",
             "que onda", "holi", "saludos", "buen dia", "hola como estas",
-            "hola necesito ayuda", "hola bot", "oye me puedes ayudar", "hola quien eres",
+            "hola necesito ayuda", "hola bot", "oye me puedes ayudar", "hola polia",
             "que puedes hacer", "en que me puedes ayudar", "que tipo de preguntas respondes",
             "hola asistente de la upq", "hello", "hi", "buenas", "hola que tal estas",
             "hola me ayudas con una duda", "ayuda por favor", "hola tengo una pregunta",
@@ -45,7 +45,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "despedida": {
         "respuesta": (
-            "¡Con gusto! 😊 Si tienes otra duda sobre la UPQ, aquí estaré. "
+            "¡Con gusto!  Si tienes otra duda sobre la UPQ, aquí estaré. "
             "También puedes consultar https://www.upq.mx o llamar al (442) 101 9000. ¡Éxito!"
         ),
         "variantes": [
@@ -60,7 +60,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "contacto_ubicacion": {
         "respuesta": (
-            " **Datos de contacto de la UPQ**\n"
+            "**Datos de contacto de la UPQ**\n"
             "- **Dirección:** Carretera Estatal 420 s/n, El Marqués, Querétaro, C.P. 76240.\n"
             "- **Teléfono (conmutador):** (442) 101 9000.\n"
             "- **Sitio web:** https://www.upq.mx\n"
@@ -84,7 +84,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "directorio_extensiones": {
         "respuesta": (
-            "☎️ **Directorio** — Conmutador (442) 101 9000, después marca la extensión:\n"
+            "**Directorio** — Conmutador (442) 101 9000, después marca la extensión:\n"
             "- Rectoría: 101 · Secretaría Administrativa: 201 · Recursos Humanos: 206 · **Caja: 211**\n"
             "- Secretaría Académica: 301 · Dirección de Investigación y Posgrado: 330\n"
             "- Mecatrónica: 311 · Manufactura Avanzada: 319 · Administración: 322 · Comercio Internacional y Aduanas: 324\n"
@@ -110,7 +110,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "historia_identidad": {
         "respuesta": (
-            "🐦 **Historia e identidad UPQ**\n"
+            "**Historia e identidad UPQ**\n"
             "- La UPQ tiene **19 años de historia** y una comunidad de **7,000 egresados**.\n"
             "- Todas sus ingenierías y licenciaturas están **acreditadas** como programas de calidad, con **acento automotriz**.\n"
             "- Programa **STEM: Women in UPQ** para impulsar a más mujeres en ingeniería y ciencias.\n"
@@ -135,7 +135,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "mision_vision_valores": {
         "respuesta": (
-            "🎯 **Filosofía institucional**\n"
+            "**Filosofía institucional**\n"
             "- **Misión:** Institución Pública de Educación Superior con oferta educativa de calidad, visión global y "
             "acento Automotriz, que forma capital humano agente de cambio vinculado al sector productivo (Industria 4.0, "
             "economía circular, innovación y responsabilidad social).\n"
@@ -160,7 +160,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "calendario_escolar": {
         "respuesta": (
-            "📅 **Calendario escolar 2026-2027**\n"
+            "**Calendario escolar 2026-2027**\n"
             "- **Sep–Dic 2026:** 1 sep – 18 dic 2026. Reinscripción 1–4 sep. Vacaciones 21–31 dic. "
             "Último día de baja voluntaria: 4 dic. Días no laborables: 1 y 2 nov, 16 nov y 25 dic.\n"
             "- **Ene–Abr 2027:** 11 ene – 23 abr 2027. Reinscripción 4–8 ene (extemporánea 11–15 ene). "
@@ -183,7 +183,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "oferta_educativa": {
         "respuesta": (
-            "🎓 **Oferta educativa (7 programas, 10 cuatrimestres con título intermedio de TSU en el 6.º)**\n"
+            "**Oferta educativa (7 programas, 10 cuatrimestres con título intermedio de TSU en el 6.º)**\n"
             "1. **Ingeniería en Mecatrónica** — TSU en Automatización.\n"
             "2. **Ingeniería en Tecnologías de la Información e Innovación Digital** — TSU en Desarrollo de Software Multiplataforma.\n"
             "3. **Ingeniería en Tecnología Automotriz** — TSU en Tecnología Automotriz.\n"
@@ -192,7 +192,7 @@ INTENCIONES = {
             "6. **Licenciatura en Administración** — TSU en Gestión del Capital Humano.\n"
             "7. **Licenciatura en Comercio Internacional y Aduanas** — TSU en Procesos Logísticos.\n\n"
             "Todos los programas están acreditados. Los cuatrimestres 6.º y 10.º son de **Estadía** en empresa.\n\n"
-            "💡 Pregúntame por una carrera en específico (ej. *\"¿qué se ve en Mecatrónica?\"*) para ver su misión, "
+            "Pregúntame por una carrera en específico (ej. *\"¿qué se ve en Mecatrónica?\"*) para ver su misión, "
             "visión, perfil y mapa curricular."
         ),
         # Solo preguntas GENERALES sobre la oferta. Las preguntas sobre una carrera
@@ -213,7 +213,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "posgrados": {
         "respuesta": (
-            "📘 **Posgrados (3 maestrías, 6 cuatrimestres)**\n"
+            "**Posgrados (3 maestrías, 6 cuatrimestres)**\n"
             "1. **Maestría en Ingeniería Administrativa**\n"
             "2. **Maestría en Ingeniería en Sistemas Productivos y Tecnología Avanzada 4.0**\n"
             "3. **Maestría en Alta Dirección de las Organizaciones**\n\n"
@@ -238,7 +238,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "admision_nuevo_ingreso": {
         "respuesta": (
-            "📝 **Admisión Modalidad Mixta (nuevo ingreso, enero–abril 2027)**\n"
+            "**Admisión Modalidad Mixta (nuevo ingreso, enero–abril 2027)**\n"
             "- **Esquema:** clases sabatinas presenciales + actividades en plataforma digital entre semana.\n"
             "- **Carreras:** Comercio Internacional y Aduanas, Administración, Mecatrónica, Manufactura Avanzada y "
             "Tecnologías de la Información e Innovación Digital.\n"
@@ -265,7 +265,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "equivalencia_revalidacion": {
         "respuesta": (
-            "🔁 **Ingreso por Equivalencia, Revalidación o Transferencia (ene–abr 2027)**\n"
+            "**Ingreso por Equivalencia, Revalidación o Transferencia (ene–abr 2027)**\n"
             "- **Presencial:** ingreso a 2.º, 5.º, 8.º y 10.º cuatrimestre en las 7 carreras.\n"
             "- **Mixta:** Comercio Internacional (2.º–5.º y 7.º), Mecatrónica (2.º–5.º y 8.º), Administración, "
             "TI e Innovación Digital y Manufactura Avanzada (2.º).\n"
@@ -274,7 +274,7 @@ INTENCIONES = {
             "acta de nacimiento y plan de estudios con contenido temático).\n"
             "- **Entrevista:** 19–20 nov · **Examen de habilidades:** 25 nov · **Resultados:** 11 dic 2026.\n"
             "- **Inicio de clases:** 7 ene 2027.\n"
-            "- ⚠️ No se aceptan estudios con más de **5 años** de antigüedad; solo se revalidan materias con promedio ≥ **8.0**."
+            "- Importante: No se aceptan estudios con más de **5 años** de antigüedad; solo se revalidan materias con promedio ≥ **8.0**."
         ),
         "variantes": [
             "como me cambio de otra universidad a la upq", "revalidacion de materias", "equivalencia de estudios",
@@ -292,14 +292,14 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "movilidad_nacional": {
         "respuesta": (
-            "🚌 **Movilidad Nacional Entrante (2027-1)** — para estudiantes de licenciatura de universidades nacionales.\n"
+            "**Movilidad Nacional Entrante (2027-1)** — para estudiantes de licenciatura de universidades nacionales.\n"
             "1. **Pre-registro:** 2–15 nov 2026 en https://sistemaintegral.upq.edu.mx/admisionesmovilidad.php\n"
             "2. **Recepción de documentos:** 16–27 nov 2026 (carta de postulación, kardex, comprobante de seguro facultativo "
             "y recibo de inscripción de la universidad de origen).\n"
             "3. **Carta de aceptación:** 30 nov – 11 dic 2026.\n"
             "4. **Inicio de cuatrimestre:** 7 ene 2027.\n"
             "- Se permiten hasta **3 ciclos** de movilidad (máx. **2 consecutivos**, ninguno en estadía).\n"
-            "- 🌎 Para movilidad **internacional** existe el programa **CONTIGO, Becas Embajadores** del Estado de Querétaro."
+            "-  Para movilidad **internacional** existe el programa **CONTIGO, Becas Embajadores** del Estado de Querétaro."
         ),
         "variantes": [
             "movilidad nacional", "como hago movilidad", "intercambio con otra universidad", "movilidad estudiantil",
@@ -316,7 +316,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "becas": {
         "respuesta": (
-            "💰 **Becas institucionales UPQ (ene–abr 2027)** — solo **una beca por cuatrimestre**.\n"
+            "**Becas institucionales UPQ (ene–abr 2027)** — solo **una beca por cuatrimestre**.\n"
             "1. **Beca por Proyecto:** $2,500 M.N. mensuales (7 ene – 23 abr 2027) por 20 h/semana en un área de la UPQ. "
             "Solicitud **17–30 nov 2026** en el SII. Promedio mínimo **8.0**.\n"
             "2. **Exención por Excelencia Académica:** descuento en reinscripción. Solicitud **17 nov – 11 dic 2026**. "
@@ -341,7 +341,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "servicio_social": {
         "respuesta": (
-            "🤝 **Servicio Social** — Dirección de Vinculación (Edificio Biblioteca, 1.er piso), 08:00–17:00 h · "
+            "**Servicio Social** — Dirección de Vinculación (Edificio Biblioteca, 1.er piso), 08:00–17:00 h · "
             "`vinculacion.academica@upq.edu.mx` · ext. 405.\n"
             "1. Da de alta tu proyecto en el **SII**.\n"
             "2. Descarga e imprime el **Formato de inscripción** y recaba firmas.\n"
@@ -368,7 +368,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "estancias_estadias": {
         "respuesta": (
-            "🏭 **Estancias y Estadías**\n"
+            "**Estancias y Estadías**\n"
             "1. Haz tu **pre-registro en el SII** (Estancia I, Estancia II o Estadía).\n"
             "2. Busca empresa en la Bolsa de Trabajo o regístrala en `www.upq.mx → SII → Registro de Empresas`, enviando "
             "comprobante de domicilio (≤ 2 meses) y constancia de situación fiscal a `vinculacion.productiva@upq.edu.mx`.\n"
@@ -394,7 +394,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "formacion_dual_bolsa_trabajo": {
         "respuesta": (
-            "💼 **Formación Dual y Bolsa de Trabajo**\n"
+            "**Formación Dual y Bolsa de Trabajo**\n"
             "- **Requisitos del estudiante (Dual):** promedio > **8.0**, estatus regular, inglés **B1**, sin antecedentes "
             "disciplinarios, primer ciclo aprobado, evaluación de habilidades blandas, informe de tutor/a y disponibilidad de tiempo.\n"
             "- **Bolsa de Trabajo:** más de 2,000 oportunidades en https://www.upq.mx/bolsa-de-trabajo/\n"
@@ -417,7 +417,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "titulacion": {
         "respuesta": (
-            "🎓 **Titulación 2026**\n"
+            "**Titulación 2026**\n"
             "**TSU** — convocatoria 27 oct – 18 nov 2026 · Costo **22.00 UMA** (título electrónico ante DGP, certificado, actas).\n"
             "Requisitos: 100 % de asignaturas del 2.º ciclo, estadía liberada, sin adeudos, servicio social liberado "
             "(y certificaciones Industria 4.0 en Mecatrónica, Automotriz y Manufactura). Informes: `tramite.titulacion.tsu@upq.edu.mx`.\n\n"
@@ -442,12 +442,14 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "contrasena_sii": {
         "respuesta": (
-            "🔑 **Restablecer contraseña del SII (alumnos)**\n"
+            "**Restablecer contraseña del SII (alumnos)**\n"
             "1. Entra a https://sistemaintegral.upq.edu.mx/alumnos.php/ y da clic en **\"¿Olvidaste tu contraseña?\"**.\n"
             "2. Escribe tu **correo institucional** (ej. `014001234@upq.edu.mx`) y envía. Si no llega en 5 minutos, revisa SPAM.\n"
             "3. Abre el correo de `sau@upq.mx` (asunto *\"UPQ: Recuperar Clave Alumno\"*), entra con tu matrícula y la "
             "contraseña temporal, y cámbiala por una nueva de **mínimo 8 caracteres alfanuméricos**.\n"
-            "- Soporte: `servicios.estudiantiles@upq.edu.mx` · exts. 903, 945, 947 / 352, 353, 354."
+            "- Usuario = tu **matrícula**. La contraseña se renueva aproximadamente **cada mes**.\n"
+            "- Recomendado: Google Chrome o Mozilla Firefox con JavaScript habilitado.\n"
+            "- Soporte: `servicios.estudiantiles@upq.edu.mx` · exts. 353, 354 y 355 (soporte SII también en 903, 945, 947)."
         ),
         "variantes": [
             "olvide mi contraseña del sii", "como recupero mi contraseña", "no puedo entrar al sii", "restablecer contraseña",
@@ -463,8 +465,9 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "casilleros": {
         "respuesta": (
-            "🔐 **Casilleros** — vigencia **cuatrimestral**.\n"
-            "Trámite: entra al **SII → Pagos → Solicitar Servicio** → selecciona *Cuota de recuperación cuatrimestral de "
+            "**Casilleros** — vigencia **cuatrimestral**.\n"
+            "- **Costo:** 1.00 UMA (**$117.00**) por cuatrimestre (cuota de recuperación).\n"
+            "- **Trámite:** entra al **SII → Pagos → Solicitar Servicio** → selecciona *Cuota de recuperación cuatrimestral de "
             "casillero* → realiza el pago y llena el formulario de registro."
         ),
         "variantes": [
@@ -480,7 +483,7 @@ INTENCIONES = {
     # ------------------------------------------------------------------ #
     "centro_idiomas": {
         "respuesta": (
-            "🗣️ **Centro de Idiomas UPQ (Inglés y Alemán)**\n"
+            "**Centro de Idiomas UPQ (Inglés y Alemán)**\n"
             "- **Modalidad:** presencial sabatina, 08:00–13:00 h, planta alta del Edificio A.\n"
             "- **Inscripciones:** 22 jun – 11 sep 2026 · **Inicio:** 12 sep 2026.\n"
             "- **Exámenes de colocación:** 15–16 jul y 19–20 ago 2026 (09:00 y 14:00 h).\n"
@@ -505,7 +508,7 @@ INTENCIONES = {
         # Respuesta = pregunta de seguimiento; el detalle (horarios) lo da dialogo.py
         "respuesta": PREGUNTA_TALLER,
         "variantes": [
-            "que talleres hay", "talleres deportivos", "talleres culturales", "hay equipo de futbol",
+            "que talleres hay", "talleres deportivos", "talleres culturales", "hay taller de futbol",
             "horario de basquetbol", "donde es el taller de ajedrez", "tienen taekwondo", "clases de yoga en la upq",
             "hay taller de fotografia", "taller de baile", "actividades extracurriculares", "talleres cocurriculares",
             "a que hora es voleibol", "hay coro en la universidad", "clases de piano", "taller de dibujo",
@@ -534,7 +537,7 @@ INTENCIONES = {
     # supervisada qué NO debe responder; complementa al umbral de confianza.
     "fuera_de_dominio": {
         "respuesta": (
-            "Lo siento, solo puedo responder preguntas sobre la **Universidad Politécnica de Querétaro**. 🙏\n"
+            "Lo siento, solo puedo responder preguntas sobre la **Universidad Politécnica de Querétaro**. \n"
             "Prueba con temas como admisión, carreras, becas, calendario, titulación o transporte, "
             "o consulta https://www.upq.mx"
         ),
@@ -727,7 +730,7 @@ INGLES = "Inglés I–VIII (uno por cuatrimestre)"
 NUEVAS_INTENCIONES = {
     "carrera_mecatronica": {
         "respuesta": (
-            "🤖 **Ingeniería en Mecatrónica (IM)** — 10 cuatrimestres · TSU en **Automatización** (6.º) · "
+            "**Ingeniería en Mecatrónica (IM)** — 10 cuatrimestres · TSU en **Automatización** (6.º) · "
             "Ingeniería Mecatrónica (10.º)\n\n"
             "- **Objetivo:** crear, innovar y aplicar conocimientos en la automatización de procesos productivos, "
             "mediante la sinergia de la ingeniería mecánica, el control inteligente y la electrónica.\n"
@@ -749,7 +752,7 @@ NUEVAS_INTENCIONES = {
             "- **8.º** Diseño Asistido por Computadora, Ingeniería de Control, Programación de Robots Industriales, CAM/CNC, Diseño de Sistemas Mecatrónicos\n"
             "- **9.º** Sistemas Eléctricos Industriales, Control Avanzado, Administración de Mantenimiento, Manufactura Flexible\n"
             "- **10.º** Estadía (Ingeniería Mecatrónica)\n\n"
-            "☎️ Dirección de carrera: ext. 311"
+            "Dirección de carrera: ext. 311"
         ),
         "variantes": [
             "que se ve en mecatronica", "materias de mecatronica", "mapa curricular de ingenieria mecatronica",
@@ -771,7 +774,7 @@ NUEVAS_INTENCIONES = {
     },
     "carrera_itiid": {
         "respuesta": (
-            "💻 **Ingeniería en Tecnologías de la Información e Innovación Digital (ITIID)** — 10 cuatrimestres · "
+            "**Ingeniería en Tecnologías de la Información e Innovación Digital (ITIID)** — 10 cuatrimestres · "
             "TSU en **Desarrollo de Software Multiplataforma** (6.º)\n\n"
             "- **Objetivo:** formar profesionales capaces de desarrollar soluciones integrales basadas en tecnologías de "
             "vanguardia que optimicen los procesos y recursos del sector productivo.\n"
@@ -793,7 +796,7 @@ NUEVAS_INTENCIONES = {
             "- **8.º** Electrónica Digital, Gestión de Proyectos, Programación para IA, Administración de Servidores, Informática Forense, Optativa II\n"
             "- **9.º** Internet de las Cosas, Evaluación de Proyectos, Ciencia de Datos, Tecnologías Disruptivas, Optativa III\n"
             "- **10.º** Estadía (Ingeniería en TI e Innovación Digital)\n\n"
-            "☎️ Dirección de carrera: ext. 337"
+            "Dirección de carrera: ext. 337"
         ),
         "variantes": [
             "que se ve en tecnologias de la informacion", "materias de itiid", "mapa curricular de itiid",
@@ -815,7 +818,7 @@ NUEVAS_INTENCIONES = {
     },
     "carrera_automotriz": {
         "respuesta": (
-            "🚗 **Ingeniería en Tecnología Automotriz (ITA)** — 10 cuatrimestres · TSU en **Tecnología Automotriz** (6.º)\n\n"
+            "**Ingeniería en Tecnología Automotriz (ITA)** — 10 cuatrimestres · TSU en **Tecnología Automotriz** (6.º)\n\n"
             "- **Objetivo:** formar profesionistas competentes para desarrollar sistemas y componentes automotrices de "
             "acuerdo al mercado, así como desarrollar, implementar y validar tecnología en sistemas automotrices.\n"
             "- **Misión:** formar profesionistas en tecnología automotriz con pensamiento crítico, conciencia ciudadana, "
@@ -835,7 +838,7 @@ NUEVAS_INTENCIONES = {
             "- **8.º** Innovación Automotriz, Mecánica de Fluidos, Planeación y Control de la Producción, Elementos de Máquinas, Autotrónica\n"
             "- **9.º** Administración de Proyectos, Transferencia de Calor, Ingeniería Asistida por Computadora, Propulsión Automotriz, Transmisión de Potencia\n"
             "- **10.º** Estadía (Ingeniería en Tecnología Automotriz)\n\n"
-            "☎️ Dirección de carrera: ext. 341"
+            "Dirección de carrera: ext. 341"
         ),
         "variantes": [
             "que se ve en automotriz", "materias de tecnologia automotriz", "mapa curricular de ingenieria automotriz",
@@ -856,7 +859,7 @@ NUEVAS_INTENCIONES = {
     },
     "carrera_idia": {
         "respuesta": (
-            "📊 **Ingeniería en Datos e Inteligencia Artificial (IDIA)** — 10 cuatrimestres · TSU en **Ciencia de Datos** (6.º)\n\n"
+            "**Ingeniería en Datos e Inteligencia Artificial (IDIA)** — 10 cuatrimestres · TSU en **Ciencia de Datos** (6.º)\n\n"
             "- **Objetivo:** formar profesionistas orientados a la recopilación, almacenamiento, procesamiento en tiempo "
             "real y visualización de información con herramientas de IA y Ciencia de Datos para la toma de decisiones.\n"
             "- **Misión:** formar profesionales capaces de manejar herramientas de inteligencia artificial y ciencia de "
@@ -877,7 +880,7 @@ NUEVAS_INTENCIONES = {
             "- **8.º** Análisis de Redes Sociales, Ciberseguridad en la Nube, Inteligencia Artificial II, Ingeniería de Requerimientos, Sistemas Predictivos, Economía Digital\n"
             "- **9.º** Tendencias en Ciencia de Datos, Inteligencia de Negocios, Aplicaciones de IA, Modelado de Información Visual, Gestión de Proyectos\n"
             "- **10.º** Estadía (Ingeniería en Datos e IA)\n\n"
-            "☎️ Dirección de carrera: ext. 336"
+            "Dirección de carrera: ext. 336"
         ),
         "variantes": [
             "que se ve en datos e inteligencia artificial", "materias de idia", "mapa curricular de idia",
@@ -898,7 +901,7 @@ NUEVAS_INTENCIONES = {
     },
     "carrera_manufactura": {
         "respuesta": (
-            "🏭 **Ingeniería en Manufactura Avanzada (IMA)** *(antes Ingeniería en Tecnologías de Manufactura)* — "
+            "**Ingeniería en Manufactura Avanzada (IMA)** *(antes Ingeniería en Tecnologías de Manufactura)* — "
             "10 cuatrimestres · TSU en **Procesos de Fabricación** (6.º)\n\n"
             "- **Objetivo:** atender las necesidades de los procesos de transformación de productos manufacturados mediante "
             "la gestión de sistemas de manufactura, métodos de producción y proyectos tecnológicos.\n"
@@ -919,7 +922,7 @@ NUEVAS_INTENCIONES = {
             "- **8.º** Sistemas Avanzados de la Calidad, Sistemas de Producción, Mecánica de Materiales, Manufactura Aditiva, PLC y Redes Industriales\n"
             "- **9.º** Administración Financiera, Manufactura Flexible, Innovaciones de Manufactura, Ingeniería de Plásticos, Investigación de Operaciones\n"
             "- **10.º** Estadía (Ingeniería en Manufactura Avanzada)\n\n"
-            "☎️ Dirección de carrera: ext. 319"
+            "Dirección de carrera: ext. 319"
         ),
         "variantes": [
             "que se ve en manufactura avanzada", "materias de manufactura avanzada", "mapa curricular de manufactura",
@@ -940,7 +943,7 @@ NUEVAS_INTENCIONES = {
     },
     "carrera_administracion": {
         "respuesta": (
-            "📈 **Licenciatura en Administración (LA)** — 10 cuatrimestres · TSU en **Gestión del Capital Humano** (6.º)\n\n"
+            "**Licenciatura en Administración (LA)** — 10 cuatrimestres · TSU en **Gestión del Capital Humano** (6.º)\n\n"
             "- **Objetivo:** formar profesionistas con sólida base humanista y ética, capaces de planear, organizar, "
             "integrar, dirigir y controlar organizaciones.\n"
             "- **Misión:** formar administradores responsables con alto nivel académico, sólidas habilidades analíticas "
@@ -961,7 +964,7 @@ NUEVAS_INTENCIONES = {
             "- **8.º** Dirección Estratégica, Investigación de Operaciones, Sistemas de Información, Emprendimiento Social, Administración de la Producción\n"
             "- **9.º** Comercio y Logística Internacional, Consultoría Empresarial, Propiedad Intelectual, Innovación Sostenible, Talento Humano, Finanzas Corporativas\n"
             "- **10.º** Estadía (Licenciatura en Administración)\n\n"
-            "☎️ Dirección de carrera: ext. 322"
+            "Dirección de carrera: ext. 322"
         ),
         "variantes": [
             "que se ve en administracion", "materias de administracion", "mapa curricular de administracion",
@@ -982,7 +985,7 @@ NUEVAS_INTENCIONES = {
     },
     "carrera_comercio": {
         "respuesta": (
-            "🌎 **Licenciatura en Comercio Internacional y Aduanas (LCIA)** — 10 cuatrimestres · TSU en "
+            "**Licenciatura en Comercio Internacional y Aduanas (LCIA)** — 10 cuatrimestres · TSU en "
             "**Procesos Logísticos** (6.º)\n\n"
             "- **Objetivo:** formar profesionales capaces de dirigir, asesorar y ejecutar estrategias gerenciales y de "
             "negociación internacional, y de administrar procesos de exportación, importación, operaciones aduaneras y logística.\n"
@@ -1004,7 +1007,7 @@ NUEVAS_INTENCIONES = {
             "- **8.º** Pedimentos y Legislación Aduanera I, Tratados Comerciales Internacionales, Protocolo de Negocios, Evaluación de Proyectos, Ecosistemas Digitales\n"
             "- **9.º** Pedimentos y Legislación Aduanera II, Plan de Negocios de Exportación, Negociación Internacional, Trámites Aduanales, Consultoría\n"
             "- **10.º** Estadía (Licenciatura en Comercio Internacional y Aduanas)\n\n"
-            "☎️ Dirección de carrera: ext. 324"
+            "Dirección de carrera: ext. 324"
         ),
         "variantes": [
             "que se ve en comercio internacional", "materias de comercio internacional y aduanas", "mapa curricular de comercio internacional",
@@ -1026,7 +1029,7 @@ NUEVAS_INTENCIONES = {
     },
     "duracion_carrera": {
         "respuesta": (
-            "⏱️ **Duración de las carreras** — todas las ingenierías y licenciaturas duran lo mismo: **10 cuatrimestres**, "
+            "**Duración de las carreras** — todas las ingenierías y licenciaturas duran lo mismo: **10 cuatrimestres**, "
             "aproximadamente **3 años y 4 meses** (se cursan 3 cuatrimestres por año: sep–dic, ene–abr y may–ago).\n\n"
             "- **1.º – 3.º cuatrimestre:** primer ciclo de formación (≈ 1,575 h).\n"
             "- **4.º – 5.º cuatrimestre** y **6.º: Estadía** en empresa → título de **Técnico Superior Universitario (TSU)**.\n"
@@ -1053,7 +1056,7 @@ NUEVAS_INTENCIONES = {
     },
     "mapa_campus": {
         "respuesta": (
-            "🗺️ **Mapa del campus UPQ**\n"
+            "**Mapa del campus UPQ**\n"
             "- **Edificios académicos y laboratorios:** Edificio **A**, Edificio **B**, Edificio **C**, **CIDEA**, "
             "**CAPTA**, **LT1** y el **Edificio de Talleres Cocurriculares (TCC)**.\n"
             "- **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, "
@@ -1082,11 +1085,12 @@ NUEVAS_INTENCIONES = {
     },
     "biblioteca": {
         "respuesta": (
-            "📚 **Servicios de Biblioteca** — Edificio Biblioteca · ext. 361\n"
+            "**Servicios de Biblioteca** — Edificio Biblioteca · ext. 361\n"
             "- **Salas:** puedes apartar/rentar una sala **firmando y anotando tu matrícula** en el registro.\n"
             "- **Computadoras:** con el mismo proceso (firma + matrícula) puedes usar una computadora.\n"
             "- **Libros:** también con firma + matrícula puedes solicitar libros del acervo.\n"
-            "- **Horario:** la biblioteca cierra a las **7:00 p.m.**\n\n"
+            "- **Horario:** la biblioteca cierra a las **7:00 p.m.**\n"
+            "- **Multa:** 0.19 UMA por cada día de retraso en la entrega de material bibliográfico.\n\n"
             "Ten a la mano tu **matrícula** cuando vayas a pedir cualquier servicio."
         ),
         "variantes": [
@@ -1107,7 +1111,7 @@ NUEVAS_INTENCIONES = {
     },
     "horarios_atencion": {
         "respuesta": (
-            "🕔 **Horarios de atención**\n"
+            "**Horarios de atención**\n"
             "- **Oficinas de servicios** (Servicios Estudiantiles, Vinculación, etc.): cierran a las **5:00 p.m.** "
             "(Vinculación atiende de 8:00 a.m. a 5:00 p.m.).\n"
             "- **Biblioteca:** cierra a las **7:00 p.m.**\n\n"
@@ -1133,7 +1137,7 @@ NUEVAS_INTENCIONES = {
     },
     "prestamo_material_deportivo": {
         "respuesta": (
-            "🏀 **Préstamo de balones** — en **Servicios Estudiantiles** puedes pedir prestado un balón de "
+            "**Préstamo de balones** — en **Servicios Estudiantiles** puedes pedir prestado un balón de "
             "**fútbol soccer, voleibol, básquetbol o fútbol americano**.\n"
             "- **Requisito:** dejar tu **credencial de estudiante** mientras lo usas; te la regresan al devolver el balón.\n"
             "- Servicios Estudiantiles: exts. 352, 353 y 354.\n\n"
@@ -1158,6 +1162,370 @@ NUEVAS_INTENCIONES = {
 }
 
 INTENCIONES.update(NUEVAS_INTENCIONES)
+
+# ---------------------------------------------------------------------- #
+# ITERACIÓN 4: identidad del asistente (PolIA), equipos representativos y
+# la guía de costos / manual del SII (datos/guia_costos_y_manual_sii_upq.md)
+# ---------------------------------------------------------------------- #
+NUEVAS_INTENCIONES_4 = {
+    "sobre_polia": {
+        "respuesta": (
+            "Me llamo **PolIA**, el asistente virtual de la UPQ.\n\n"
+            "Mi nombre está inspirado en **Poli**, una de las mascotas de la universidad (los cardenales **Polo y Poli**), "
+            "combinado con **IA** de *inteligencia artificial*.\n\n"
+            "Funciono con un modelo de aprendizaje supervisado (TF-IDF + SVM) que se ejecuta localmente y clasifica tu "
+            "pregunta para darte la información oficial de la UPQ."
+        ),
+        "variantes": [
+            "como te llamas", "cual es tu nombre", "quien eres", "hola quien eres", "de donde viene tu nombre",
+            "por que te llamas polia", "que significa polia", "quien es polia", "eres un robot", "eres una ia",
+            "que tipo de bot eres", "tienes nombre", "como se llama el asistente", "polia que significa",
+            "por que ese nombre", "quien te creo", "como funcionas", "eres inteligencia artificial",
+            "tu nombre tiene que ver con la mascota", "polia viene de poli", "presentate", "dime tu nombre",
+            "que quiere decir tu nombre", "eres chatgpt", "con que modelo funcionas", "como te pusieron ese nombre",
+            "eres una persona real", "estoy hablando con un bot", "que tipo de asistente eres", "polia",
+            "eres el chatbot de la upq", "origen de tu nombre", "significado de polia", "eres poli",
+            "por que tu nombre tiene ia", "como sabes las respuestas", "de donde sacas la informacion",
+            "eres humano", "nombre del chatbot", "que es polia",
+        ],
+    },
+    "equipos_representativos": {
+        "respuesta": (
+            "**Equipos representativos de la UPQ**\n"
+            "- **Deportivos:** Básquetbol, Fútbol femenil, Fútbol varonil, Voleibol, Béisbol varonil y Flag (tochito).\n"
+            "- **Cívicos y artísticos:** Banda de guerra, Escolta, Banda de rock, Rondalla y Canto.\n"
+            "- **Académicos y otros:** Oratoria, Debate y E-sports.\n\n"
+            "Si formas parte de un equipo representativo, en el SII (*Seguimiento Cuatrimestral > Carga Académica Actual*) "
+            "aparece como tu **Taller Cocurricular**. Para informes, acude a Cultura y Deporte (ext. 372)."
+        ),
+        "variantes": [
+            "equipos representativos", "que equipos representativos hay", "hay equipo de futbol", "equipo de futbol femenil",
+            "futbol varonil representativo", "hay equipo de basquetbol", "equipo de voleibol de la upq", "hay equipo de beisbol",
+            "beisbol varonil", "equipo de flag", "equipo de tochito representativo", "banda de guerra", "escolta de la upq",
+            "hay banda de rock", "rondalla", "grupo de canto", "equipo de oratoria", "club de debate", "equipo de debate",
+            "e-sports", "hay equipo de esports", "videojuegos competitivos en la upq", "como entro a un equipo representativo",
+            "quiero representar a la universidad", "selecciones deportivas de la upq", "representativos culturales",
+            "hay equipo femenil", "la upq compite en torneos", "como me uno a la escolta", "quiero entrar a la banda de guerra",
+            "concursos de oratoria", "equipo representativo de basquet", "hay seleccion de futbol", "grupos representativos",
+            "representativo de voleibol", "equipo de beisbol de la universidad", "quiero tocar en la banda de rock",
+            "pruebas para el equipo de futbol", "el representativo cuenta como taller", "representativos de la politecnica",
+        ],
+    },
+    "costos_inscripcion": {
+        "respuesta": (
+            "**Cuotas de licenciatura** (tarifas en UMA diario, vigentes hasta nueva actualización)\n"
+            "- **Proceso de admisión:** 15.93 UMA\n"
+            "- **Inscripción nuevo ingreso:** 45.00 UMA (trabajadores UPQ o sus hijos: 38.51)\n"
+            "  - En partes: 2 pagos bimestrales de 22.50 · 4 pagos mensuales de 11.25 · 5 pagos de 9.00\n"
+            "- **Reinscripción cuatrimestral:** 45.00 UMA (trabajadores UPQ o sus hijos: 38.51)\n"
+            "  - En partes: 2 pagos bimestrales de 24.67 · 4 pagos mensuales de 12.33 · 5 pagos de 9.87\n"
+            "  - **Reinscripción temprana** (apoyo a la economía de los estudiantes): 42.00 UMA\n"
+            "  - **Reinscripción extemporánea:** 49.35 UMA (trabajadores UPQ o sus hijos: 42.20)\n"
+            "- **Recursamiento de asignatura:** 10.89 UMA · **Curso especial:** 13.61 · "
+            "**Evaluación a título de competencia:** 17.70\n"
+            "- **Equivalencia, revalidación o transferencia:** 10.89 UMA · **Inscripción practicante:** 5.92\n\n"
+            "Los pagos se generan en el **SII > Pagos**. Las cuotas de posgrado son distintas (pregúntame por la maestría)."
+        ),
+        "variantes": [
+            "cuanto cuesta la inscripcion", "cuanto cuesta la reinscripcion", "costo de la colegiatura", "cuanto pago por cuatrimestre",
+            "precio de la reinscripcion", "cuanto cuesta estudiar en la upq", "puedo pagar la reinscripcion en partes",
+            "reinscripcion en pagos mensuales", "cuanto cuesta la reinscripcion extemporanea", "cuanto cuesta el recursamiento",
+            "costo de recursar una materia", "cuanto cuesta un curso especial", "evaluacion a titulo de competencia costo",
+            "reinscripcion temprana", "descuento para hijos de trabajadores upq", "cuanto es la inscripcion de nuevo ingreso",
+            "cuantas uma es la reinscripcion", "pagar en 5 pagos", "pago bimestral de reinscripcion", "cuanto cuesta un cuatrimestre",
+            "es cara la upq", "costos de la universidad", "cuotas de licenciatura", "tabulador de cuotas",
+            "catalogo de cuotas", "cuanto cuesta ser alumno de la upq", "precio por cuatrimestre", "colegiatura upq",
+            "si me reinscribo tarde cuanto pago", "pago de inscripcion en mensualidades", "cuanto cuesta la inscripcion de practicante",
+            "costo de reinscripcion para trabajadores", "es gratis la universidad", "cuanto se paga al semestre",
+            "monto de la reinscripcion", "cuanto pago si repruebo una materia", "costo del curso especial de licenciatura",
+            "tarifas de inscripcion", "cuotas en uma", "cuanto cuesta inscribirme",
+            "inscripcion 45 uma", "reinscripcion 45 uma", "cuanto cuesta reinscribirme tarde", "pago de reinscripcion en 4 mensualidades",
+            "cuanto pago de colegiatura cada cuatrimestre",
+        ],
+    },
+    "costos_documentos": {
+        "respuesta": (
+            "**Costos de documentos y servicios**\n"
+            "- **Constancia de estudios:** 0.83 UMA · **Constancia de créditos aprobados:** 0.83 UMA\n"
+            "- **Historial académico, boleta de calificaciones o kárdex:** 1.10 UMA cada uno\n"
+            "- **Certificado de estudios parcial:** 7.10 UMA ($833.00) · **Duplicado de certificado final:** 7.10 UMA\n"
+            "- **Duplicado de constancia de servicio social:** 1.17 UMA\n"
+            "- **Emisión de título:** Licenciatura 12.26 UMA ($2,933.00) · TSU $2,581.00 · Posgrado 24.50 UMA ($3,736.00) · "
+            "Título electrónico 4.61 UMA ($541.00)\n"
+            "- **Reposición de credencial (TAG) estudiante / transporte:** 1.77 UMA (**$208.00**)\n"
+            "- **Fotocopias e impresiones:** 100 copias 0.83 UMA ($97.00) · 200 copias 1.45 UMA ($170.00)\n"
+            "- **Casillero cuatrimestral:** 1.00 UMA ($117.00) · **Multa biblioteca:** 0.19 UMA por día de retraso\n"
+            "- **Inglés:** evaluación de reubicación de nivel o curso intensivo, 10.89 UMA ($1,278.00) · "
+            "Cursos complementarios $2,112.00\n"
+            "- **Práctica remedial:** 0.61 UMA ($72.00)\n\n"
+            "Se solicitan en **SII > Pagos > Solicitar Servicio**."
+        ),
+        "variantes": [
+            "cuanto cuesta una constancia de estudios", "como pido una constancia", "costo del kardex", "cuanto cuesta el kardex",
+            "precio de la boleta de calificaciones", "cuanto cuesta el historial academico", "costo del certificado parcial",
+            "perdi mi credencial cuanto cuesta reponerla", "reposicion de credencial", "reposicion del tag de transporte",
+            "cuanto cuestan las copias", "costo de impresiones", "duplicado de certificado", "constancia de creditos aprobados",
+            "duplicado de constancia de servicio social", "cuanto cuesta el curso intensivo de ingles",
+            "examen de reubicacion de ingles costo", "cuanto es la multa de la biblioteca", "me atrase en entregar un libro",
+            "cuanto cuesta la emision del titulo", "costo de cursos complementarios", "practica remedial costo",
+            "necesito una constancia para el seguro", "tramitar constancia de estudios", "cuanto cuesta un documento oficial",
+            "costos de tramites escolares", "precio de constancias", "credencial nueva costo", "se me perdio el tag",
+            "costo de fotocopias", "cuanto pago por una boleta", "certificado de estudios cuanto cuesta",
+            "precio del duplicado del certificado", "cuanto cuesta imprimir en la upq", "costo de la credencial de transporte",
+            "documentos que puedo solicitar", "cuanto cuesta la constancia", "costo de servicios escolares",
+            "precios de documentos", "constancia 0.83 uma", "cuanto cuesta reponer la credencial", "precio de 100 copias",
+            "costo de un duplicado", "cuanto cuesta pedir mi historial academico impreso",
+        ],
+    },
+    "certificacion_industria40": {
+        "respuesta": (
+            "**Certificación y Plataforma Industria 4.0**\n"
+            "- **Certificación Industria 4.0:** cuatrimestral 6.20 UMA ($727.00) · en 2 pagos bimestrales de 3.47 UMA ($407.00) · "
+            "en 4 pagos mensuales de 1.74 UMA ($204.00) · total 31.01 UMA ($3,638.00)\n"
+            "- **Plataforma Industria 4.0:** mismas tarifas (cuatrimestral $727.00, total $3,638.00)\n\n"
+            "Las certificaciones en Industria 4.0 son requisito para la titulación de TSU en **Mecatrónica, Tecnología "
+            "Automotriz y Manufactura Avanzada**."
+        ),
+        "variantes": [
+            "certificacion industria 4.0", "cuanto cuesta la certificacion industria 4.0", "plataforma industria 4.0",
+            "que es la certificacion 4.0", "costo de la plataforma industria 4.0", "pagar certificacion en mensualidades",
+            "certificacion 4.0 es obligatoria", "certificaciones para titularme de mecatronica", "precio total de la certificacion",
+            "certificacion industria 4.0 cuatrimestral", "industria 4.0 pago bimestral", "cuanto pago por la plataforma 4.0",
+            "certificacion para automotriz", "certificacion para manufactura avanzada", "por que me cobran industria 4.0",
+            "cobro de industria 4.0", "que carreras necesitan certificacion 4.0", "costo total industria 4.0",
+            "certificacion 4.0 en 4 pagos", "plataforma 4.0 cuanto cuesta", "industria 4.0 727 pesos",
+            "certificaciones industria cuatro punto cero", "requisito de certificacion para tsu", "certificado industria 4.0",
+            "pago de plataforma industria", "certificacion tecnologica", "cuanto cuesta certificarse", "uma de la certificacion 4.0",
+            "certificacion industria 40", "cobro de plataforma", "mensualidad de la certificacion", "certificacion obligatoria mecatronica",
+            "precio certificacion industria", "industria 4.0 total 3638", "como pago la certificacion 4.0",
+            "certificacion 4.0 manufactura", "certificacion 4.0 automotriz", "plataforma industria 4.0 bimestral",
+            "que incluye la plataforma 4.0", "certificacion de competencias 4.0",
+        ],
+    },
+    "servicios_laboratorio": {
+        "respuesta": (
+            "**Servicios de laboratorio y pruebas técnicas** (cada servicio cobra preparación de muestra + prueba + reporte)\n"
+            "- **Espectrofotometría VIS:** preparación $12 · medida $88 · reporte $18\n"
+            "- **Intemperismo acelerado en cámara de arco de xenón:** preparación $282 · prueba $82 · reporte $13,989\n"
+            "- **Intemperismo en cámara de temperatura y humedad:** preparación $282 · prueba $50 · reporte $9,344\n"
+            "- **Intemperismo en cámara de radiación UV:** preparación $282 · prueba $50 · reporte $9,344\n"
+            "- **Intemperismo en cámara de temperatura controlada con/sin radiación IR:** preparación $282 · prueba $106 · reporte $9,344\n"
+            "- **Calorimetría diferencial de barrido (DSC):** preparación $170 · medida $1,275 · reporte $255\n"
+            "- **Análisis termogravimétrico (TGA):** preparación $170 · medida $1,275 · reporte $255\n"
+            "- **Impacto en caída libre:** preparación $12 · prueba $88 · reporte $18\n"
+            "- **Microscopía de alta resolución:** preparación $117 · prueba $878 · reporte $176"
+        ),
+        "variantes": [
+            "servicios de laboratorio", "pruebas de laboratorio para empresas", "cuanto cuesta una prueba de laboratorio",
+            "espectrofotometria", "camara de arco de xenon", "intemperismo acelerado", "calorimetria diferencial de barrido",
+            "analisis termogravimetrico", "prueba tga", "prueba dsc", "microscopia de alta resolucion", "prueba de impacto en caida libre",
+            "camara de radiacion uv", "camara de temperatura y humedad", "la upq hace pruebas tecnicas", "renta de laboratorios",
+            "costos de pruebas de materiales", "analisis de materiales en la upq", "puedo mandar muestras a analizar",
+            "precio de microscopia", "laboratorio de pruebas", "ensayos de laboratorio", "reporte de resultados de laboratorio",
+            "servicios tecnologicos a empresas", "cuanto cuesta el reporte de intemperismo", "pruebas de envejecimiento acelerado",
+            "laboratorio de caracterizacion", "medicion de espectrofotometria vis", "pruebas con radiacion infrarroja",
+            "cuanto cobran por analizar una muestra", "preparacion de muestras", "servicios de laboratorio externos",
+            "pruebas termicas de materiales", "tienen microscopio de alta resolucion", "pruebas de resistencia al impacto",
+            "cotizacion de pruebas de laboratorio", "laboratorio para tesis", "pruebas de degradacion por uv",
+            "calorimetria precio", "termogravimetria costo",
+        ],
+    },
+    "seguro_facultativo": {
+        "respuesta": (
+            "**Seguro Facultativo (IMSS)** — servicio médico **gratuito** del IMSS para estudiantes inscritos que **no** "
+            "tengan otra protección médica (por padres, cónyuge o trabajo).\n\n"
+            "**Paso 1. Verifica tu vigencia:** entra a https://serviciosdigitales.imss.gob.mx/gestionAsegurados-web-externo/vigencia "
+            "con tu **NSS**, **CURP** y correo personal, y descarga la **Constancia de Vigencia**. Si marca *inconsistencias en "
+            "datos*, acude a la subdelegación del IMSS.\n\n"
+            "**Paso 2. Según tu caso:**\n"
+            "- **Ya estoy asegurado por la UPQ:** envía la constancia a `seguro.facultativo@upq.edu.mx` y tramita tu carnet "
+            "en la clínica del IMSS más cercana a tu domicilio.\n"
+            "- **No estoy asegurado:** acude a la ventanilla de **Servicios Estudiantiles** con tu constancia para el alta.\n"
+            "- **Estoy asegurado por otra institución, trabajo, padres o cónyuge:** si quieres el seguro de la UPQ, primero "
+            "tramita la **baja de la afiliación anterior**, saca una nueva constancia y acude a Servicios Estudiantiles. Si "
+            "prefieres conservar tu seguro actual, debes ir a Servicios Estudiantiles a **firmar el formato de renuncia**."
+        ),
+        "variantes": [
+            "seguro facultativo", "como tramito el seguro facultativo", "tengo seguro medico como estudiante", "seguro del imss para estudiantes",
+            "como me doy de alta en el imss", "constancia de vigencia imss", "nss para el seguro", "como saco mi numero de seguridad social",
+            "la upq me da seguro medico", "seguro gratuito imss", "ya tengo seguro por mis papas", "renuncia al seguro facultativo",
+            "como cambio mi seguro de otra escuela a la upq", "baja del seguro de mi escuela anterior", "correo de seguro facultativo",
+            "carnet del imss", "clinica del imss que me toca", "inconsistencias en datos imss", "estoy asegurado por mi trabajo",
+            "vigencia de derechos imss", "servicio medico para alumnos", "seguro medico universitario", "alta en el seguro facultativo",
+            "sefa upq", "tengo derecho al seguro del imss", "si me enfermo tengo seguro", "seguro de gastos medicos de la escuela",
+            "como verifico si estoy asegurado", "constancia de vigencia de derechos", "tramite del imss",
+            "me asegura la universidad", "seguro social estudiantes", "darme de alta en el imss como estudiante",
+            "ya tengo imss por mi esposo", "formato de renuncia al seguro", "como uso el seguro facultativo",
+            "seguro facultativo paso a paso", "donde entrego mi constancia de vigencia", "no estoy asegurado que hago",
+            "imss upq",
+        ],
+    },
+    "sii_calificaciones": {
+        "respuesta": (
+            "**Calificaciones en el SII** (menú *Desempeño Escolar*)\n"
+            "- **Boleta de calificaciones:** materias de los últimos dos cuatrimestres, promedios y créditos.\n"
+            "- **Historial académico:** todas las materias cursadas por ciclo con su tipo de evaluación "
+            "(ordinario, final, extraordinario, regularización…).\n"
+            "- **Materias no acreditadas:** asignaturas reprobadas vigentes.\n"
+            "- **Kardex:** todo tu plan de estudios: acreditadas, pendientes y no acreditadas.\n"
+            "- Las calificaciones **parciales (P1, P2, P3)** del cuatrimestre actual están en *Seguimiento Cuatrimestral > "
+            "Carga Académica Actual*.\n\n"
+            "**Importante:**\n"
+            "- La calificación mínima aprobatoria (competente) es **7.0**. **NP** = No Presentó (equivale a 0.0); **NC** = No Competente.\n"
+            "- Si acumulas **5 o más materias no acreditadas**, no podrás llevar carga normal y deberás tramitar una **Carga "
+            "Académica Especial** con tu tutor, tu director de programa y Orientación Educativa."
+        ),
+        "variantes": [
+            "donde veo mis calificaciones", "como consulto mi boleta", "donde veo mi kardex", "historial academico en el sii",
+            "cual es la calificacion minima aprobatoria", "con cuanto se aprueba", "que significa np", "que significa nc",
+            "repruebo con 6", "materias no acreditadas", "cuantas materias puedo reprobar", "que pasa si repruebo 5 materias",
+            "carga academica especial", "donde veo mis parciales", "calificaciones del primer parcial", "mi promedio general",
+            "donde veo mi promedio", "desempeño escolar sii", "como se si aprobe", "que es no competente",
+            "examen extraordinario", "regularizacion de materias", "materias reprobadas", "ver mi boleta de calificaciones",
+            "cuantos creditos llevo", "que pasa si tengo muchas materias reprobadas", "me pusieron np", "no presente el examen",
+            "consultar calificaciones finales", "tipos de evaluacion", "calificacion aprobatoria upq", "kardex del sii",
+            "materias que me faltan", "avance de mi plan de estudios", "como saco mi promedio", "mis notas",
+            "donde salen las calificaciones", "repetir materias", "calificaciones p1 p2 p3", "ya subieron calificaciones",
+            "con cuanto se aprueba una materia", "calificacion minima para aprobar una materia", "cuanto necesito para pasar una materia",
+            "con que calificacion paso la materia", "con 7 apruebo la materia",
+        ],
+    },
+    "sii_pagos": {
+        "respuesta": (
+            "**Pagos en el SII** (menú *Pagos y Solicitud de Servicios*)\n"
+            "1. En **Pagos en Proceso**, da clic en **Solicitar Servicio**, elige el concepto y presiona **Enviar Solicitud**.\n"
+            "2. Se abre el portal **Multipagos de BBVA** (habilita las ventanas emergentes / pop-ups).\n\n"
+            "**Formas de pago y tiempo en reflejarse:**\n"
+            "- **Tarjeta de crédito o débito (Visa/Mastercard):** inmediato. Sube tu comprobante en el formulario de Servicios Estudiantiles.\n"
+            "- **Cheque electrónico BBVA o transferencia CLABE:** hasta **72 horas**.\n"
+            "- **Sucursal o Practicaja BBVA** (con la ficha de referencia): de **24 a 48 horas**. Practicaja no acepta "
+            "centavos; si el monto los tiene, paga en ventanilla. Al terminar, presiona **Terminar Transacción**.\n\n"
+            "En **Pagos Realizados** ves tu historial y recibos; en **Adeudos**, los pagos vencidos. Si un pago no aparece "
+            "después del tiempo indicado, acude con tu comprobante a Servicios Escolares."
+        ),
+        "variantes": [
+            "como pago en el sii", "como pago mi reinscripcion", "donde genero mi referencia de pago", "formas de pago",
+            "puedo pagar con tarjeta", "pagar por transferencia", "cuanto tarda en reflejarse mi pago", "pague y no aparece",
+            "multipagos bbva", "ficha de deposito", "pagar en practicaja", "practicaja no acepta centavos", "pagar en oxxo",
+            "como veo mis adeudos", "tengo un adeudo", "pagos realizados", "donde descargo mi recibo de pago",
+            "como solicito un servicio en el sii", "no se abre la pagina del banco", "pago en sucursal bbva",
+            "cuantas horas tarda la transferencia", "referencia bancaria", "clabe para pagar", "comprobante de pago",
+            "mi pago no se refleja", "como pago la colegiatura", "pagar en linea upq", "se puede pagar en efectivo",
+            "pago con tarjeta de debito", "ventanas emergentes bbva", "donde pago los tramites", "pagos en proceso",
+            "como saco la ficha de pago", "metodos de pago de la universidad", "el banco para pagar la upq",
+            "ya pague y sigo con adeudo", "subir comprobante de pago", "terminar transaccion", "pago con cheque electronico",
+            "como pagar en el banco",
+        ],
+    },
+    "caal": {
+        "respuesta": (
+            "**CAAL — Centro de Auto Aprendizaje de Lenguas** (en el SII, menú *CAAL*)\n"
+            "- **Reservations:** agenda sesiones en salas de práctica (*Make a Reservation*), clubes de conversación "
+            "(*Conversation Schedule*) o tutorías (*Tutoring Schedule*).\n"
+            "- **Reglas:** máximo **3 sesiones por día**; en horarios de alta demanda (12:00, 12:50, 14:00 y 14:50) solo "
+            "1 sesión. Los sábados opera de **07:50 a 12:50** solo en *Reading in Module*, *Reading in Sofa* y *Multimedia*.\n"
+            "- **Cancelaciones:** si no puedes asistir, cancela con el botón rojo. **3 faltas** generan una sanción que "
+            "bloquea futuras reservaciones.\n"
+            "- **CAAL Record:** tu historial de asistencias, cancelaciones y faltas.\n"
+            "- **Materials:** materiales en PDF según tu nivel."
+        ),
+        "variantes": [
+            "que es el caal", "centro de auto aprendizaje de lenguas", "como reservo en el caal", "make a reservation",
+            "club de conversacion de ingles", "tutorias de ingles", "cuantas sesiones puedo reservar al dia", "caal sabados",
+            "me sancionaron en el caal", "como cancelo una reservacion del caal", "faltas en el caal", "materiales de ingles en el sii",
+            "caal record", "horario del caal", "reservar sala de practica de ingles", "conversation schedule",
+            "tutoring schedule", "reading in module", "practicar ingles en la upq", "autoaprendizaje de idiomas",
+            "no puedo reservar en el caal", "bloqueo de reservaciones", "cuantas faltas puedo tener en el caal",
+            "caal horarios de alta demanda", "descargar materiales de mi nivel de ingles", "sesiones de ingles extra",
+            "como uso el caal", "coordinacion de lenguas extranjeras", "multimedia caal", "reservaciones de ingles",
+            "caal upq", "auto aprendizaje", "sala de idiomas", "como asisto al club de conversacion", "practica de ingles en el sii",
+            "cancelar sesion caal", "historial de asistencias caal", "caal reglas", "reservar tutoria", "ingles caal",
+        ],
+    },
+    "orientacion_educativa": {
+        "respuesta": (
+            "**Orientación Educativa y Seguimiento Médico** (en el SII, módulo confidencial)\n"
+            "- **Solicitar atención** psicológica, pedagógica o de tutoría: da clic en **Solicitar Atención**, escribe el motivo "
+            "y guarda. Solo puedes tener **una solicitud activa** a la vez y puedes cancelarla antes de que la agenden.\n"
+            "- **Sesiones programadas:** ves fecha, hora y especialista; confirma tu asistencia o cancela. Para reprogramar, "
+            "cancela y escribe a `rosalinda.salgado@upq.mx` con tu disponibilidad.\n"
+            "- **Historial de sesiones** y, al cerrar la atención, puedes dejar un comentario.\n"
+            "- **Seguimiento médico:** tus datos médicos básicos (enfermedades, discapacidades, tipo de sangre, NSS y estatus "
+            "del seguro). Mantenlo actualizado para emergencias.\n\n"
+            "Orientación Educativa: ext. 365."
+        ),
+        "variantes": [
+            "necesito un psicologo", "apoyo psicologico", "orientacion educativa", "como pido una cita con el psicologo",
+            "me siento mal y necesito hablar con alguien", "atencion psicologica en la upq", "tutoria", "como solicito tutoria",
+            "apoyo pedagogico", "solicitar atencion en el sii", "reprogramar mi cita de orientacion", "cancelar cita con psicologo",
+            "seguimiento medico en el sii", "actualizar mi tipo de sangre", "datos medicos en el sii", "tengo ansiedad",
+            "estres por la escuela", "ayuda emocional", "la upq tiene psicologos", "es confidencial la orientacion",
+            "sesiones programadas", "confirmar asistencia a mi sesion", "historial de sesiones", "correo de orientacion educativa",
+            "me cuesta concentrarme en clase", "depresion", "asesoria pedagogica", "como hablo con un orientador",
+            "atencion a la salud mental", "necesito apoyo con mis estudios", "cita de orientacion", "solicitud de atencion activa",
+            "registrar una discapacidad", "estatus de mi seguro en el sii", "acompañamiento psicologico", "consejeria estudiantil",
+            "tengo problemas personales", "quiero hablar con un tutor", "orientador vocacional", "salud mental upq",
+        ],
+    },
+    "alta_baja_materias": {
+        "respuesta": (
+            "**Alta y baja de materias** (en el SII, durante los periodos del calendario escolar)\n"
+            "1. En el **Panel Principal** aparece el botón **Solicitudes Altas y/o Bajas**.\n"
+            "2. Da clic en **Solicitar Asignatura** (o **Solicitar Asignatura de Inglés**) para ver la oferta con grupo, "
+            "cupo, inscritos, docente, aula y horario.\n"
+            "3. Elige la materia y presiona **Agregar asignatura seleccionada**; se envía a autorización de tu **Director de Programa**.\n\n"
+            "**Importante:** revisa el campo **Oportunidad**. Si la materia es en **segunda o tercera oportunidad**, al "
+            "autorizarla se genera automáticamente la referencia de pago (recursamiento: 10.89 UMA) en *Pagos en Proceso*.\n\n"
+            "Periodo para enero–abril 2027: **4 al 8 y 11 al 15 de enero de 2027**."
+        ),
+        "variantes": [
+            "como doy de alta una materia", "como doy de baja una materia", "alta y baja de materias", "solicitar asignatura",
+            "agregar una materia en el sii", "quitar una materia", "como me inscribo a una materia de ingles",
+            "solicitud de altas y bajas", "quiero cambiar de grupo", "materia en segunda oportunidad", "tercera oportunidad",
+            "quien autoriza mi alta de materia", "no me aparece el boton de altas", "como recurso una materia",
+            "inscribir materia reprobada", "oferta de materias", "ver cupo de los grupos", "solicitar asignatura de ingles",
+            "mi director no autoriza la materia", "agregar asignatura seleccionada", "se genera pago al dar de alta materia",
+            "cambio de materias", "dar de baja asignatura", "como meto una materia", "como saco una materia de mi carga",
+            "procedimiento de alta de materias", "alta de materias en el sii", "me falta una materia en mi horario",
+            "quiero adelantar una materia", "materias disponibles para inscribir", "baja de una asignatura en el sii",
+            "oportunidad de la materia", "alta de asignatura de ingles", "pedir una materia", "solicitar materia de otro grupo",
+            "panel principal altas y bajas", "como agrego ingles", "cambiar materias del cuatrimestre", "registrar materia",
+            "aprobacion del director de programa",
+        ],
+    },
+    "sii_general": {
+        "respuesta": (
+            "**¿Qué puedes hacer en el SII?** (https://sistemaintegral.upq.edu.mx/alumnos.php, usuario = matrícula)\n"
+            "- **Información personal:** consulta y actualiza teléfono, correo, estado civil (*Actualizar* > *Guardar*).\n"
+            "- **Seguimiento cuatrimestral:** tu **horario de clases**, carga académica actual (aula, grupo, docente, parciales) "
+            "e historial de cuatrimestres.\n"
+            "- **Desempeño escolar:** boleta, historial académico, materias no acreditadas y kardex.\n"
+            "- **Becas:** historial y estatus de tus solicitudes.\n"
+            "- **Pagos y solicitud de servicios:** referencias de pago, constancias y adeudos.\n"
+            "- **CAAL:** reservaciones para practicar idiomas.\n"
+            "- **Bolsa de trabajo:** actualiza tu currículum UPQ, imprímelo o sube tu CV en PDF (máx. 5 MB).\n"
+            "- **Orientación educativa y seguimiento médico.**\n"
+            "- **Accesos directos:** calendario escolar, catálogo de cuotas, manual del SII, seguro facultativo, servicio social "
+            "(requiere generalmente **45 materias aprobadas**), estancias y estadías y movilidad académica.\n\n"
+            "Revisa el panel periódicamente para enterarte de convocatorias."
+        ),
+        "variantes": [
+            "que puedo hacer en el sii", "para que sirve el sii", "donde veo mi horario de clases", "como veo mi horario",
+            "como actualizo mis datos personales", "cambiar mi telefono en el sii", "actualizar mi correo en el sii",
+            "secciones del sii", "manual del sii", "como subo mi cv al sii", "actualizar curriculum en el sii",
+            "donde veo mi grupo y salon", "carga academica actual", "quien es mi profesor", "en que aula me toca",
+            "historial de cuatrimestres", "que significa ni y ri", "seguimiento cuatrimestral", "imprimir mi cv con formato upq",
+            "tamaño maximo del cv", "panel principal del sii", "que hay en el sistema integral", "funciones del sii",
+            "donde veo mi informacion personal", "accesos directos del sii", "como uso el sistema integral", "guia del sii",
+            "mi horario semanal", "donde veo mis materias inscritas", "mis datos de domicilio", "modulo de alumnos",
+            "que es el sistema integral de informacion", "menu del sii", "horario de mis materias en el sii",
+            "en que salon es mi clase", "cambiar mi estado civil en el sii", "como edito mi perfil del sii",
+            "donde aparece mi docente", "subir curriculum pdf", "que opciones tiene el sii",
+        ],
+    },
+}
+
+INTENCIONES.update(NUEVAS_INTENCIONES_4)
 
 for _intencion, _extra in VARIANTES_EXTRA.items():
     INTENCIONES[_intencion]["variantes"].extend(_extra)

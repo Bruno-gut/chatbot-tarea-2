@@ -668,6 +668,21 @@
 
 ---
 
+### Equipos Representativos
+La UPQ cuenta con los siguientes equipos/grupos representativos:
+- **Deportivos:** Básquetbol, Fútbol femenil, Fútbol varonil, Voleibol, Béisbol varonil y Flag (tochito).
+- **Cívicos y artísticos:** Banda de guerra, Escolta, Banda de rock, Rondalla y Canto.
+- **Académicos y otros:** Oratoria, Debate y E-sports.
+- Si perteneces a un equipo representativo, en el SII (*Seguimiento Cuatrimestral > Carga Académica Actual*) aparece también como tu **Taller Cocurricular**.
+
+---
+
+## Asistente Virtual PolIA
+- El asistente virtual de la UPQ se llama **PolIA**.
+- **Origen del nombre:** está inspirado en **Poli**, una de las mascotas institucionales (los cardenales Polo y Poli), combinado con **IA** (inteligencia artificial).
+
+---
+
 ## Rutas de Transporte Escolar ("El Pollo") - SD 2026
 
 ### Ruta 01 - Avenida de la Luz

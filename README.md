@@ -1,6 +1,8 @@
-# 🐦 Chatbot UPQ — Clasificación supervisada de intenciones
+# PolIA — Asistente virtual de la UPQ con aprendizaje supervisado
 
-Asistente virtual que responde preguntas frecuentes sobre la **Universidad Politécnica de Querétaro (UPQ)** usando un modelo de **aprendizaje supervisado** entrenado y ejecutado **localmente** (TF-IDF + SVM lineal con scikit-learn). No se usa ninguna API comercial ni servicio en la nube.
+**PolIA** es un asistente virtual que responde preguntas frecuentes sobre la **Universidad Politécnica de Querétaro (UPQ)** usando un modelo de **aprendizaje supervisado** entrenado y ejecutado **localmente** (TF-IDF + SVM lineal con scikit-learn). No se usa ninguna API comercial ni servicio en la nube.
+
+El nombre **PolIA** está inspirado en **Poli**, una de las mascotas de la UPQ (los cardenales Polo y Poli), combinado con **IA** (inteligencia artificial). La interfaz usa detalles en rojo, el color institucional.
 
 **Tarea especial 2/2 · FIA**
 
@@ -15,13 +17,13 @@ Asistente virtual que responde preguntas frecuentes sobre la **Universidad Polit
 
 | Algoritmo | F1-macro validación cruzada (5-fold) | F1-macro prueba | Accuracy prueba |
 |---|---|---|---|
-| **SVM lineal (elegido)** | **0.841 ± 0.011** | **0.882** | **0.883** |
-| Regresión Logística | 0.833 ± 0.013 | 0.882 | 0.883 |
-| Naive Bayes Multinomial | 0.811 ± 0.006 | 0.833 | 0.836 |
-| KNN (k=5, coseno) | 0.729 ± 0.024 | 0.762 | 0.765 |
+| **SVM lineal (elegido)** | **0.797 ± 0.018** | **0.803** | **0.804** |
+| Regresión Logística | 0.792 ± 0.025 | 0.793 | 0.796 |
+| Naive Bayes Multinomial | 0.764 ± 0.030 | 0.801 | 0.812 |
+| KNN (k=5, coseno) | 0.686 ± 0.023 | 0.691 | 0.706 |
 
-- Corpus: **1,405 preguntas**, **35 intenciones** (34 temas de la UPQ, incluida una por cada carrera, + `fuera_de_dominio`), 40–45 variantes por intención.
-- Fallback con umbral **τ = 0.30**: se responde ≈ 92 % de las preguntas válidas con ≈ 93 % de acierto, y se rechaza ≈ 84 % de las preguntas ajenas a la UPQ que el modelo nunca vio.
+- Corpus: **1,939 preguntas**, **48 intenciones** (47 temas de la UPQ, incluida una por cada carrera, + `fuera_de_dominio`), 40–45 variantes por intención.
+- Fallback con umbral **τ = 0.40**: se responde ≈ 83 % de las preguntas válidas con ≈ 92 % de acierto, y se rechaza ≈ 88 % de las preguntas ajenas a la UPQ que el modelo nunca vio.
 - **Diálogo de varios turnos** para transporte y talleres: el bot pregunta qué ruta o qué tipo de taller (deportivo/cultural) te interesa y luego desglosa paradas u horarios.
 - Análisis completo (matrices de confusión, métricas por clase, análisis de errores y elección del umbral) en [`notebook_modelo_upq.ipynb`](notebook_modelo_upq.ipynb).
 
@@ -39,6 +41,7 @@ chatbot-tarea-2/
 ├── requirements.txt
 ├── datos/
 │   ├── base_de_conocimiento_oficial_upq.md   # Información oficial de la UPQ (fuente)
+│   ├── guia_costos_y_manual_sii_upq.md       # Catálogo de cuotas, seguro facultativo y manual del SII (fuente)
 │   ├── construir_corpus.py                   # Genera el CSV a partir de las intenciones y variantes
 │   └── corpus_upq.csv                        # Dataset final: texto, intencion, respuesta
 └── modelos/
@@ -108,7 +111,7 @@ Ejecuta todas las celdas (*Run → Run All Cells*). La última sección guarda `
 python app.py
 ```
 
-Abre en el navegador **http://127.0.0.1:7860** y escribe tu pregunta. Debajo de cada respuesta se muestra la intención detectada y la confianza del modelo.
+Abre en el navegador **http://127.0.0.1:7860** y escribe tu pregunta a PolIA. Debajo de cada respuesta se muestra la intención detectada y la confianza del modelo.
 
 ---
 
@@ -119,15 +122,15 @@ pregunta ──► limpiar_texto ──► TF-IDF ──► SVM calibrado ──
                                                                 │
                       ┌─────────────────────────────────────────┤
                       ▼                                         ▼
-        intención = fuera_de_dominio                confianza < 0.30 ?
-        o confianza < 0.30  ──► FALLBACK            no ──► respuesta oficial de la intención
+        intención = fuera_de_dominio                confianza < 0.40 ?
+        o confianza < 0.40  ──► FALLBACK            no ──► respuesta oficial de la intención
 ```
 
 1. **Corpus** (`datos/corpus_upq.csv`): cada fila es una forma de preguntar algo (`texto`), su etiqueta (`intencion`) y la respuesta oficial (`respuesta`), redactada a partir de `base_de_conocimiento_oficial_upq.md`.
 2. **Limpieza** (`preprocesamiento.py`): minúsculas, sin acentos, sin signos de puntuación y sin *stopwords* (se conservan los interrogativos *qué, cuándo, dónde…* porque distinguen intenciones).
 3. **Vectorización TF-IDF**: combinación de n-gramas de palabras (1-2) y de caracteres (2-5). Los de caracteres hacen al modelo robusto a faltas de ortografía (*"contrasena"*, *"kiero"*) y a variaciones de una palabra (*titulo / titularme*).
 4. **Clasificación**: SVM lineal (`LinearSVC`) envuelto en `CalibratedClassifierCV` para obtener probabilidades.
-5. **Fallback**: si el modelo predice `fuera_de_dominio` o su confianza es menor a 0.30, el chatbot pide reformular la pregunta en lugar de arriesgarse a dar información equivocada.
+5. **Fallback**: si el modelo predice `fuera_de_dominio` o su confianza es menor a 0.40, el chatbot pide reformular la pregunta en lugar de arriesgarse a dar información equivocada.
 6. **Diálogo (rutas y talleres)**: cuando la intención es `transporte_escolar` o `talleres_cocurriculares`, `dialogo.py` busca en la pregunta la ruta (número, nombre o parada, ej. *"plaza del sol"* → Ruta 04) o el taller (*"yoga"*, *"deportivos"*). Si lo encuentra, muestra directamente la tabla de horarios; si no, pregunta *"¿Qué ruta te interesa?"* o *"¿deportivos o culturales?"* y, con la siguiente respuesta del usuario (*"la 2"*, *"culturales"*), desglosa los horarios. El modelo de ML decide el **tema**; el diálogo resuelve el **detalle**.
 
 ```
@@ -137,10 +140,11 @@ Usuario: la 2                          Bot: Ruta 02 – Pedro Escobedo (tabla de
 
 ### Intenciones
 
-- **Institucionales:** `saludo`, `despedida`, `contacto_ubicacion`, `directorio_extensiones`, `historia_identidad`, `mision_vision_valores`, `mapa_campus`.
+- **Institucionales:** `saludo`, `despedida`, `sobre_polia`, `contacto_ubicacion`, `directorio_extensiones`, `historia_identidad`, `mision_vision_valores`, `mapa_campus`.
 - **Oferta educativa:** `oferta_educativa`, `duracion_carrera`, `posgrados` y una intención por carrera con su misión, visión, perfiles y mapa curricular: `carrera_mecatronica`, `carrera_itiid`, `carrera_automotriz`, `carrera_idia`, `carrera_manufactura`, `carrera_administracion`, `carrera_comercio`.
 - **Ingreso y trámites:** `admision_nuevo_ingreso`, `equivalencia_revalidacion`, `movilidad_nacional`, `becas`, `calendario_escolar`, `servicio_social`, `estancias_estadias`, `formacion_dual_bolsa_trabajo`, `titulacion`, `contrasena_sii`.
-- **Servicios:** `casilleros`, `biblioteca`, `horarios_atencion`, `prestamo_material_deportivo`, `centro_idiomas`, `talleres_cocurriculares`, `transporte_escolar`.
+- **Costos y SII:** `costos_inscripcion`, `costos_documentos`, `certificacion_industria40`, `servicios_laboratorio`, `seguro_facultativo`, `sii_general`, `sii_calificaciones`, `sii_pagos`, `alta_baja_materias`, `caal`, `orientacion_educativa`.
+- **Servicios:** `casilleros`, `biblioteca`, `horarios_atencion`, `prestamo_material_deportivo`, `centro_idiomas`, `talleres_cocurriculares`, `equipos_representativos`, `transporte_escolar`.
 - **Rechazo:** `fuera_de_dominio`.
 
 ### ¿Por qué SVM?

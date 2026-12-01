@@ -1,5 +1,5 @@
 """
-Interfaz de chat del asistente UPQ (Gradio).
+PolIA — interfaz de chat del asistente virtual de la UPQ (Gradio).
 
 Este script NO entrena nada: solo
   1. carga el modelo y el vectorizador ya entrenados (modelos/*.pkl),
@@ -32,11 +32,13 @@ UMBRAL = config["umbral_confianza"]
 CLASE_RECHAZO = config["clase_rechazo"]
 
 MENSAJE_FALLBACK = (
-    "🤔 No estoy seguro de haber entendido tu pregunta. ¿Puedes reformularla con otras palabras?\n\n"
+    "No estoy seguro de haber entendido tu pregunta. ¿Puedes reformularla con otras palabras?\n\n"
     "Puedo ayudarte con: **carreras (mapa curricular, misión y visión de cada una), duración de las carreras, "
     "posgrados, admisión, equivalencia, movilidad, becas, calendario escolar, servicio social, estancias y estadías, "
-    "formación dual y bolsa de trabajo, titulación, contraseña del SII, casilleros, biblioteca, horarios de atención, préstamo de balones, "
-    "Centro de Idiomas, talleres, transporte escolar, mapa del campus y directorio**.\n\n"
+    "formación dual y bolsa de trabajo, titulación, costos y cuotas, seguro facultativo, uso del SII (calificaciones, "
+    "pagos, alta y baja de materias, CAAL), orientación educativa, casilleros, biblioteca, horarios de atención, "
+    "préstamo de balones, Centro de Idiomas, talleres, equipos representativos, transporte escolar, mapa del campus "
+    "y directorio**.\n\n"
     "También puedes consultar https://www.upq.mx o llamar al (442) 101 9000."
 )
 
@@ -83,32 +85,58 @@ def responder(pregunta: str, historial: list | None = None) -> dict:
 def chat(mensaje: str, historial: list) -> str:
     r = responder(mensaje, historial)
     detalle = r["origen"]
-    pie = f"\n\n<sub>🔎 intención: `{r['intencion']}` · confianza: {r['confianza']:.0%} · {detalle}</sub>"
+    pie = f"\n\n<sub>intención: `{r['intencion']}` · confianza: {r['confianza']:.0%} · {detalle}</sub>"
     return r["texto"] + pie
 
 
-demo = gr.ChatInterface(
-    fn=chat,
-    title="🐦 Asistente virtual UPQ",
-    description=(
-        "Pregúntame sobre la **Universidad Politécnica de Querétaro**. "
-        "Clasificador supervisado (TF-IDF + SVM lineal) ejecutado localmente; "
-        f"si la confianza es menor a {UMBRAL:.0%} te pediré reformular la pregunta."
-    ),
-    examples=[
-        "¿Qué materias se ven en Mecatrónica?",
-        "¿Cuánto dura la carrera?",
-        "¿Cómo aparto una sala en la biblioteca?",
-        "¿Cuándo inicia el cuatrimestre enero-abril?",
-        "¿Qué becas hay y qué promedio necesito?",
-        "Olvidé mi contraseña del SII",
-        "¿A qué hora pasa el camión de Pedro Escobedo?",
-        "¿Cuánto cuesta titularme de ingeniería?",
-    ],
-    chatbot=gr.Chatbot(height=520, placeholder="Escribe tu pregunta sobre la UPQ 👇"),
-    textbox=gr.Textbox(placeholder="Ej. ¿Cómo hago mi servicio social?", submit_btn=True),
-)
+# --------------------------------------------------------------------------- #
+# Interfaz: PolIA, con detalles en rojo (color institucional de la UPQ)
+# --------------------------------------------------------------------------- #
+ROJO_UPQ = "#B5121B"
+
+CSS = f"""
+#encabezado {{ border-left: 6px solid {ROJO_UPQ}; padding: 6px 0 6px 16px; margin-bottom: 4px; }}
+#encabezado h1 {{ color: {ROJO_UPQ}; font-size: 2.1rem; font-weight: 800; margin: 0; letter-spacing: .5px; }}
+#encabezado h1 span {{ color: inherit; opacity: .55; font-weight: 700; }}
+#encabezado p {{ margin: 4px 0 0; opacity: .85; }}
+#encabezado .nota {{ font-size: .85rem; opacity: .65; }}
+.bot strong, .bot b {{ color: {ROJO_UPQ}; }}
+.bot table th {{ background: {ROJO_UPQ} !important; color: #fff !important; }}
+.dark .bot strong, .dark .bot b {{ color: #ff6b72; }}
+footer {{ display: none !important; }}
+"""
+
+ENCABEZADO = f"""
+<div id="encabezado">
+  <h1>PolIA <span>· UPQ</span></h1>
+  <p>Asistente virtual de la <b style="color:{ROJO_UPQ}">Universidad Politécnica de Querétaro</b>.</p>
+  <p class="nota">Clasificador supervisado (TF-IDF + SVM lineal) ejecutado localmente. Si la confianza es menor a
+  {UMBRAL:.0%}, te pediré reformular la pregunta.</p>
+</div>
+"""
+
+with gr.Blocks(title="PolIA · Asistente UPQ", fill_height=True) as demo:
+    gr.HTML(ENCABEZADO)
+    gr.ChatInterface(
+        fn=chat,
+        examples=[
+            "¿Qué materias se ven en Mecatrónica?",
+            "¿Qué rutas de transporte hay?",
+            "¿Qué talleres hay?",
+            "¿Cuánto cuesta la reinscripción?",
+            "¿Cómo tramito el seguro facultativo?",
+            "¿Qué equipos representativos hay?",
+            "Olvidé mi contraseña del SII",
+            "¿Por qué te llamas PolIA?",
+        ],
+        chatbot=gr.Chatbot(height=540, placeholder="Hola, soy **PolIA**. Escribe tu pregunta sobre la UPQ."),
+        textbox=gr.Textbox(placeholder="Ej. ¿Cómo hago mi servicio social?", submit_btn=True),
+    )
 
 
 if __name__ == "__main__":
-    demo.launch(theme=gr.themes.Soft())
+    demo.launch(
+        theme=gr.themes.Soft(primary_hue="red", secondary_hue="red", neutral_hue="slate"),
+        css=CSS,
+        footer_links=[],  # sin "Usar vía API", "Construido con Gradio" ni "Configuración"
+    )

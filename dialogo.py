@@ -115,7 +115,7 @@ RUTAS = {
             (9, "05:58", "12:58", "Bernardo Quintana esquina Los Arcos"),
             (10, "06:35", "13:35", "U.P.Q."),
         ],
-        "nota": "⚠️ Al iniciar la obra sobre el puente de las vías del tren se revisarán opciones de ruta y horarios.",
+        "nota": "Importante: Al iniciar la obra sobre el puente de las vías del tren se revisarán opciones de ruta y horarios.",
         "claves": ["pie de la cuesta", "pedregal", "uteq", "diamante", "blvd de la nacion", "euripides", "tlaloc",
                    "plaza del parque", "corregidora", "bolanos", "los arcos"],
     },
@@ -230,17 +230,18 @@ MARCA_RUTA = "¿Qué ruta te interesa?"
 MARCA_TALLER = "¿Te interesan los talleres deportivos o los culturales?"
 
 PREGUNTA_RUTA = (
-    "🚍 **Transporte escolar \"El Pollo\" (SD 2026)** — hay 6 rutas:\n"
+    "**Transporte escolar \"El Pollo\" (SD 2026)** — hay 6 rutas:\n"
     + "\n".join(f"{n}. {r['nombre'].split('– ')[1]}" for n, r in RUTAS.items())
     + f"\n\n**{MARCA_RUTA}** Escribe el número o el nombre (ej. *\"2\"* o *\"Pedro Escobedo\"*) "
     "y te doy sus paradas y horarios."
 )
 PREGUNTA_TALLER = (
-    "⚽🎨 **Talleres cocurriculares (sep–dic 2026)** — hay dos tipos:\n"
+    "**Talleres cocurriculares (sep–dic 2026)** — hay dos tipos:\n"
     "- **Deportivos:** Ajedrez, Basquetbol, Futbol, Taekwondo, Tochito Flag y Voleibol.\n"
     "- **Culturales:** Baile de Salón, Batería, Coro, Dibujo, Folclore, Fotografía, Jazz, Piano, "
     "Producción Musical y Yoga.\n\n"
-    f"**{MARCA_TALLER}** También puedes escribir el nombre de un taller (ej. *\"yoga\"*)."
+    f"**{MARCA_TALLER}** También puedes escribir el nombre de un taller (ej. *\"yoga\"*).\n\n"
+    "Si lo que buscas es representar a la UPQ, pregúntame por los **equipos representativos**."
 )
 
 
@@ -307,7 +308,7 @@ def detalle_ruta(n: int) -> str:
     ruta = RUTAS[n]
     filas = "\n".join(f"| {num} | {mat} | {ves} | {parada} |" for num, mat, ves, parada in ruta["paradas"])
     texto = (
-        f"🚍 **{ruta['nombre']}**\n\n"
+        f"**{ruta['nombre']}**\n\n"
         "| No. | Matutino | Vespertino | Parada |\n|:--|:--|:--|:--|\n" + filas
     )
     if ruta["nota"]:
@@ -326,7 +327,7 @@ def detalle_talleres(categoria: str, taller: str | None = None) -> str:
     tabla = "\n".join(f"| {n} | {d} | {h} | {l} |" for n, d, h, l in filas)
     otra = "culturales" if categoria == "deportivos" else "deportivos"
     return (
-        f"{'⚽' if categoria == 'deportivos' else '🎨'} {titulo} — cuatrimestre sep–dic 2026\n\n"
+        f"{titulo} — cuatrimestre sep–dic 2026\n\n"
         "| Taller | Día | Horario | Lugar |\n|:--|:--|:--|:--|\n" + tabla + "\n\n"
         f"Informes en Cultura y Deporte (ext. 372). ¿Quieres ver también los talleres **{otra}**? "
         "Escribe su tipo o el nombre de un taller."
@@ -367,6 +368,8 @@ def responder_seguimiento(pregunta: str, historial: list) -> str | None:
         n = extraer_ruta(pregunta, esperando=True)
         return detalle_ruta(n) if n else None
     if pendiente == "taller":
+        if "representativ" in _normalizar(pregunta):
+            return None  # pregunta por equipos representativos, no por talleres: lo resuelve el clasificador
         categoria, taller = extraer_taller(pregunta)
         return detalle_talleres(categoria, taller) if categoria else None
     return None
