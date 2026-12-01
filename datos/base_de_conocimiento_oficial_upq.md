@@ -809,3 +809,16 @@ La UPQ cuenta con los siguientes equipos/grupos representativos:
 - **Edificios académicos y laboratorios:** Edificio A, Edificio B, Edificio C, CIDEA, CAPTA, LT1, Edificio Talleres Cocurriculares.
 - **Áreas de servicios y recreación:** Biblioteca, Cafetería Principal, Cafetería (cerca de Edificio A / Canchas), Canchas Múltiples 1 y 2, y canchas deportivas externas.
 - **Accesos y estacionamientos:** Zonas de estacionamiento, Caseta 1 (Entrada/Salida) y Caseta 2 (Entrada).
+
+### Contenido de los Edificios
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo. El **Edificio C** tiene además el **laboratorio de redes**.
+- **CIDEA y CAPTA:** diferentes talleres de la carrera de **Tecnología Automotriz**.
+- **LT1:** la **sala 3D**, el Salón de Artes Visuales y diferentes **laboratorios de Manufactura**.
+
+### Códigos de Salón
+- Formato: `<EDIFICIO>-<PLANTA><SALÓN>`, por ejemplo **B-102**.
+- **Edificio:** LT1, A, B, C, **D** (Biblioteca), **CI** (CIDEA) y **CA** (CAPTA).
+- **Planta:** el primer dígito después del guion: **1** = planta baja, **2** = planta alta.
+- **Salón:** los dos dígitos siguientes son el número de salón.
+- Ejemplo: **C-205** = Edificio C, planta alta, salón 05.

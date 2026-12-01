@@ -1062,13 +1062,20 @@ NUEVAS_INTENCIONES = {
             "- **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, "
             "Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.\n"
             "- **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.\n\n"
-            "**Ubicaciones conocidas:**\n"
-            "- Centro de Idiomas: planta alta del **Edificio A**.\n"
-            "- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.\n"
-            "- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.\n\n"
+            "**Qué hay en cada edificio:**\n"
+            "- **Edificio A:** aulas; Centro de Idiomas en la planta alta.\n"
+            "- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.\n"
+            "- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.\n"
+            "- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.\n"
+            "- **Biblioteca:** en el primer piso está la Dirección de Vinculación.\n\n"
+            "**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta "
+            "(1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.\n\n"
             "Tu horario en el **SII** indica el edificio y salón de cada materia."
         ),
         "variantes": [
+            "donde esta el salon b-102", "busca el salon c-205", "en que edificio esta el lt1-110", "donde queda el aula a-201",
+            "donde esta el laboratorio de redes", "donde estan los salones de computo", "donde esta la sala 3d",
+            "donde estan los talleres de automotriz", "donde estan los laboratorios de manufactura", "como leo el codigo de mi salon",
             "donde estan los salones", "donde esta el edificio a", "mapa del campus", "edificios de la upq",
             "donde queda el edificio c", "donde esta la cafeteria", "donde estan las canchas", "como encuentro mi salon",
             "en que edificio son las clases", "que es el cidea", "donde esta capta", "donde esta el lt1",

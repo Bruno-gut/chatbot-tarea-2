@@ -18,6 +18,7 @@ from pathlib import Path
 import gradio as gr
 import joblib
 
+import croquis
 import dialogo
 from preprocesamiento import limpiar_texto
 
@@ -68,6 +69,13 @@ def responder(pregunta: str, historial: list | None = None) -> dict:
     # 2) Clasificación supervisada de la intención
     intencion, confianza = clasificar(pregunta)
 
+    # 3) Croquis: un código de salón (B-102) o "¿dónde está el edificio C?" genera la imagen 28x28
+    ubicacion = croquis.responder(pregunta, intencion if confianza >= UMBRAL else None)
+    if ubicacion:
+        texto, imagen = ubicacion
+        return {"intencion": "mapa_campus", "confianza": confianza, "fallback": False, "texto": texto,
+                "origen": "croquis del campus", "imagen": imagen}
+
     if intencion == CLASE_RECHAZO:
         # El modelo reconoció con seguridad que la pregunta es ajena a la UPQ
         texto, fallback = respuestas[CLASE_RECHAZO], True
@@ -75,17 +83,20 @@ def responder(pregunta: str, historial: list | None = None) -> dict:
         # El modelo no está seguro: preferimos pedir que reformule antes que dar información equivocada
         texto, fallback = MENSAJE_FALLBACK, True
     else:
-        # 3) Transporte y talleres: detalle directo si la pregunta trae la ruta/taller; si no, pregunta de seguimiento
+        # 4) Transporte y talleres: detalle directo si la pregunta trae la ruta/taller; si no, pregunta de seguimiento
         texto, fallback = dialogo.responder_intencion(intencion, pregunta) or respuestas[intencion], False
 
     origen = "fallback" if fallback else "respuesta oficial"
     return {"intencion": intencion, "confianza": confianza, "fallback": fallback, "texto": texto, "origen": origen}
 
 
-def chat(mensaje: str, historial: list) -> str:
+def chat(mensaje: str, historial: list):
     r = responder(mensaje, historial)
     detalle = r["origen"]
     pie = f"\n\n<sub>intención: `{r['intencion']}` · confianza: {r['confianza']:.0%} · {detalle}</sub>"
+    if r.get("imagen"):
+        # Dos mensajes: el texto y la imagen del croquis
+        return [r["texto"] + pie, gr.Image(value=r["imagen"], show_label=False)]
     return r["texto"] + pie
 
 
@@ -128,6 +139,7 @@ with gr.Blocks(title="PolIA · Asistente UPQ", fill_height=True) as demo:
             "¿Qué equipos representativos hay?",
             "Olvidé mi contraseña del SII",
             "¿Por qué te llamas PolIA?",
+            "¿Dónde está el salón B-102?",
         ],
         chatbot=gr.Chatbot(height=540, placeholder="Hola, soy **PolIA**. Escribe tu pregunta sobre la UPQ."),
         textbox=gr.Textbox(placeholder="Ej. ¿Cómo hago mi servicio social?", submit_btn=True),

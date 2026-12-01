@@ -17,13 +17,13 @@ El nombre **PolIA** está inspirado en **Poli**, una de las mascotas de la UPQ (
 
 | Algoritmo | F1-macro validación cruzada (5-fold) | F1-macro prueba | Accuracy prueba |
 |---|---|---|---|
-| **SVM lineal (elegido)** | **0.797 ± 0.018** | **0.803** | **0.804** |
-| Regresión Logística | 0.792 ± 0.025 | 0.793 | 0.796 |
-| Naive Bayes Multinomial | 0.764 ± 0.030 | 0.801 | 0.812 |
-| KNN (k=5, coseno) | 0.686 ± 0.023 | 0.691 | 0.706 |
+| **SVM lineal (elegido)** | **0.793 ± 0.024** | **0.828** | **0.828** |
+| Regresión Logística | 0.794 ± 0.018 | 0.814 | 0.818 |
+| Naive Bayes Multinomial | 0.775 ± 0.010 | 0.784 | 0.790 |
+| KNN (k=5, coseno) | 0.677 ± 0.026 | 0.716 | 0.723 |
 
-- Corpus: **1,939 preguntas**, **48 intenciones** (47 temas de la UPQ, incluida una por cada carrera, + `fuera_de_dominio`), 40–45 variantes por intención.
-- Fallback con umbral **τ = 0.40**: se responde ≈ 83 % de las preguntas válidas con ≈ 92 % de acierto, y se rechaza ≈ 88 % de las preguntas ajenas a la UPQ que el modelo nunca vio.
+- Corpus: **1,949 preguntas**, **48 intenciones** (47 temas de la UPQ, incluida una por cada carrera, + `fuera_de_dominio`), 40–50 variantes por intención. SVM y Regresión Logística empatan en validación cruzada; el SVM gana en prueba.
+- Fallback con umbral **τ = 0.40**: se responde ≈ 86 % de las preguntas válidas con ≈ 92 % de acierto, y se rechaza ≈ 80 % de las preguntas ajenas a la UPQ que el modelo nunca vio.
 - **Diálogo de varios turnos** para transporte y talleres: el bot pregunta qué ruta o qué tipo de taller (deportivo/cultural) te interesa y luego desglosa paradas u horarios.
 - Análisis completo (matrices de confusión, métricas por clase, análisis de errores y elección del umbral) en [`notebook_modelo_upq.ipynb`](notebook_modelo_upq.ipynb).
 
@@ -37,6 +37,7 @@ chatbot-tarea-2/
 ├── entrenar.py                  # Script de entrenamiento: compara 4 modelos y exporta los .pkl
 ├── preprocesamiento.py          # Limpieza de texto compartida por notebook, entrenamiento y app
 ├── dialogo.py                   # Preguntas de seguimiento y horarios de rutas y talleres
+├── croquis.py                   # Croquis del campus 28x28 (matplotlib) y búsqueda de salones
 ├── notebook_modelo_upq.ipynb    # Ciclo de vida completo del modelo, documentado y con resultados
 ├── requirements.txt
 ├── datos/
@@ -136,6 +137,18 @@ pregunta ──► limpiar_texto ──► TF-IDF ──► SVM calibrado ──
 ```
 Usuario: ¿hay transporte escolar?     Bot: Hay 6 rutas… ¿Qué ruta te interesa?
 Usuario: la 2                          Bot: Ruta 02 – Pedro Escobedo (tabla de 14 paradas con horario matutino y vespertino)
+```
+
+### Croquis del campus (imagen 28 x 28)
+
+`croquis.py` representa el campus como una matriz de **28 x 28 píxeles** (fondo negro, edificios en blanco) y la dibuja con **matplotlib**. Cuando preguntas por un edificio, un laboratorio o un salón, PolIA responde con el texto y la imagen, con el edificio **resaltado en amarillo**.
+
+- **Códigos de salón:** `<EDIFICIO>-<PLANTA><SALÓN>`. Edificio: LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA); planta: 1 = baja, 2 = alta; luego dos dígitos del salón. Ej. **B-102** = Edificio B, planta baja, salón 02.
+- **Lugares:** salas isópticas y salones de cómputo (B y C), laboratorio de redes (C), talleres de Automotriz (CIDEA y CAPTA), sala 3D y laboratorios de Manufactura (LT1), Centro de Idiomas (A).
+- Un código inválido (ej. *E-101* o *B-305*) se explica en lugar de dibujarse mal.
+
+```powershell
+python croquis.py   # genera croquis_campus.png, croquis_B.png y croquis_CA_CI.png de ejemplo
 ```
 
 ### Intenciones

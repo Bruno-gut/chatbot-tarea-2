@@ -12369,15 +12369,169 @@ cuanto dura un cuatrimestre,duracion_carrera,"**Duración de las carreras** — 
 - **10.º cuatrimestre: Estadía** en empresa → título de **Licenciatura / Ingeniería**.
 
 Es decir, a mitad de la carrera ya obtienes un título de TSU. Las **maestrías** duran **6 cuatrimestres**."
+donde esta el salon b-102,mapa_campus,"**Mapa del campus UPQ**
+- **Edificios académicos y laboratorios:** Edificio **A**, Edificio **B**, Edificio **C**, **CIDEA**, **CAPTA**, **LT1** y el **Edificio de Talleres Cocurriculares (TCC)**.
+- **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
+- **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
+
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
+
+Tu horario en el **SII** indica el edificio y salón de cada materia."
+busca el salon c-205,mapa_campus,"**Mapa del campus UPQ**
+- **Edificios académicos y laboratorios:** Edificio **A**, Edificio **B**, Edificio **C**, **CIDEA**, **CAPTA**, **LT1** y el **Edificio de Talleres Cocurriculares (TCC)**.
+- **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
+- **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
+
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
+
+Tu horario en el **SII** indica el edificio y salón de cada materia."
+en que edificio esta el lt1-110,mapa_campus,"**Mapa del campus UPQ**
+- **Edificios académicos y laboratorios:** Edificio **A**, Edificio **B**, Edificio **C**, **CIDEA**, **CAPTA**, **LT1** y el **Edificio de Talleres Cocurriculares (TCC)**.
+- **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
+- **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
+
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
+
+Tu horario en el **SII** indica el edificio y salón de cada materia."
+donde queda el aula a-201,mapa_campus,"**Mapa del campus UPQ**
+- **Edificios académicos y laboratorios:** Edificio **A**, Edificio **B**, Edificio **C**, **CIDEA**, **CAPTA**, **LT1** y el **Edificio de Talleres Cocurriculares (TCC)**.
+- **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
+- **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
+
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
+
+Tu horario en el **SII** indica el edificio y salón de cada materia."
+donde esta el laboratorio de redes,mapa_campus,"**Mapa del campus UPQ**
+- **Edificios académicos y laboratorios:** Edificio **A**, Edificio **B**, Edificio **C**, **CIDEA**, **CAPTA**, **LT1** y el **Edificio de Talleres Cocurriculares (TCC)**.
+- **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
+- **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
+
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
+
+Tu horario en el **SII** indica el edificio y salón de cada materia."
+donde estan los salones de computo,mapa_campus,"**Mapa del campus UPQ**
+- **Edificios académicos y laboratorios:** Edificio **A**, Edificio **B**, Edificio **C**, **CIDEA**, **CAPTA**, **LT1** y el **Edificio de Talleres Cocurriculares (TCC)**.
+- **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
+- **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
+
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
+
+Tu horario en el **SII** indica el edificio y salón de cada materia."
+donde esta la sala 3d,mapa_campus,"**Mapa del campus UPQ**
+- **Edificios académicos y laboratorios:** Edificio **A**, Edificio **B**, Edificio **C**, **CIDEA**, **CAPTA**, **LT1** y el **Edificio de Talleres Cocurriculares (TCC)**.
+- **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
+- **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
+
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
+
+Tu horario en el **SII** indica el edificio y salón de cada materia."
+donde estan los talleres de automotriz,mapa_campus,"**Mapa del campus UPQ**
+- **Edificios académicos y laboratorios:** Edificio **A**, Edificio **B**, Edificio **C**, **CIDEA**, **CAPTA**, **LT1** y el **Edificio de Talleres Cocurriculares (TCC)**.
+- **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
+- **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
+
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
+
+Tu horario en el **SII** indica el edificio y salón de cada materia."
+donde estan los laboratorios de manufactura,mapa_campus,"**Mapa del campus UPQ**
+- **Edificios académicos y laboratorios:** Edificio **A**, Edificio **B**, Edificio **C**, **CIDEA**, **CAPTA**, **LT1** y el **Edificio de Talleres Cocurriculares (TCC)**.
+- **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
+- **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
+
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
+
+Tu horario en el **SII** indica el edificio y salón de cada materia."
+como leo el codigo de mi salon,mapa_campus,"**Mapa del campus UPQ**
+- **Edificios académicos y laboratorios:** Edificio **A**, Edificio **B**, Edificio **C**, **CIDEA**, **CAPTA**, **LT1** y el **Edificio de Talleres Cocurriculares (TCC)**.
+- **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
+- **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
+
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
+
+Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde estan los salones,mapa_campus,"**Mapa del campus UPQ**
 - **Edificios académicos y laboratorios:** Edificio **A**, Edificio **B**, Edificio **C**, **CIDEA**, **CAPTA**, **LT1** y el **Edificio de Talleres Cocurriculares (TCC)**.
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde esta el edificio a,mapa_campus,"**Mapa del campus UPQ**
@@ -12385,10 +12539,14 @@ donde esta el edificio a,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 mapa del campus,mapa_campus,"**Mapa del campus UPQ**
@@ -12396,10 +12554,14 @@ mapa del campus,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 edificios de la upq,mapa_campus,"**Mapa del campus UPQ**
@@ -12407,10 +12569,14 @@ edificios de la upq,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde queda el edificio c,mapa_campus,"**Mapa del campus UPQ**
@@ -12418,10 +12584,14 @@ donde queda el edificio c,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde esta la cafeteria,mapa_campus,"**Mapa del campus UPQ**
@@ -12429,10 +12599,14 @@ donde esta la cafeteria,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde estan las canchas,mapa_campus,"**Mapa del campus UPQ**
@@ -12440,10 +12614,14 @@ donde estan las canchas,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 como encuentro mi salon,mapa_campus,"**Mapa del campus UPQ**
@@ -12451,10 +12629,14 @@ como encuentro mi salon,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 en que edificio son las clases,mapa_campus,"**Mapa del campus UPQ**
@@ -12462,10 +12644,14 @@ en que edificio son las clases,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 que es el cidea,mapa_campus,"**Mapa del campus UPQ**
@@ -12473,10 +12659,14 @@ que es el cidea,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde esta capta,mapa_campus,"**Mapa del campus UPQ**
@@ -12484,10 +12674,14 @@ donde esta capta,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde esta el lt1,mapa_campus,"**Mapa del campus UPQ**
@@ -12495,10 +12689,14 @@ donde esta el lt1,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde estan los talleres cocurriculares,mapa_campus,"**Mapa del campus UPQ**
@@ -12506,10 +12704,14 @@ donde estan los talleres cocurriculares,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 croquis de la universidad,mapa_campus,"**Mapa del campus UPQ**
@@ -12517,10 +12719,14 @@ croquis de la universidad,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde esta el estacionamiento,mapa_campus,"**Mapa del campus UPQ**
@@ -12528,10 +12734,14 @@ donde esta el estacionamiento,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 por que caseta entro,mapa_campus,"**Mapa del campus UPQ**
@@ -12539,10 +12749,14 @@ por que caseta entro,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde esta la sala isoptica,mapa_campus,"**Mapa del campus UPQ**
@@ -12550,10 +12764,14 @@ donde esta la sala isoptica,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 en que edificio esta el centro de idiomas,mapa_campus,"**Mapa del campus UPQ**
@@ -12561,10 +12779,14 @@ en que edificio esta el centro de idiomas,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde esta la oficina de servicios estudiantiles,mapa_campus,"**Mapa del campus UPQ**
@@ -12572,10 +12794,14 @@ donde esta la oficina de servicios estudiantiles,mapa_campus,"**Mapa del campus 
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 cuantos edificios hay,mapa_campus,"**Mapa del campus UPQ**
@@ -12583,10 +12809,14 @@ cuantos edificios hay,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 distribucion del campus,mapa_campus,"**Mapa del campus UPQ**
@@ -12594,10 +12824,14 @@ distribucion del campus,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde esta el edificio b,mapa_campus,"**Mapa del campus UPQ**
@@ -12605,10 +12839,14 @@ donde esta el edificio b,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 soy nuevo y no se donde esta mi salon,mapa_campus,"**Mapa del campus UPQ**
@@ -12616,10 +12854,14 @@ soy nuevo y no se donde esta mi salon,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde estan las aulas,mapa_campus,"**Mapa del campus UPQ**
@@ -12627,10 +12869,14 @@ donde estan las aulas,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 planta alta del edificio a,mapa_campus,"**Mapa del campus UPQ**
@@ -12638,10 +12884,14 @@ planta alta del edificio a,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 ubicacion de los edificios,mapa_campus,"**Mapa del campus UPQ**
@@ -12649,10 +12899,14 @@ ubicacion de los edificios,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 como me muevo dentro del campus,mapa_campus,"**Mapa del campus UPQ**
@@ -12660,10 +12914,14 @@ como me muevo dentro del campus,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde esta la cancha de futbol,mapa_campus,"**Mapa del campus UPQ**
@@ -12671,10 +12929,14 @@ donde esta la cancha de futbol,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde estan los laboratorios,mapa_campus,"**Mapa del campus UPQ**
@@ -12682,10 +12944,14 @@ donde estan los laboratorios,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 que hay en el campus,mapa_campus,"**Mapa del campus UPQ**
@@ -12693,10 +12959,14 @@ que hay en el campus,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde esta la caseta 1,mapa_campus,"**Mapa del campus UPQ**
@@ -12704,10 +12974,14 @@ donde esta la caseta 1,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 salones de clase,mapa_campus,"**Mapa del campus UPQ**
@@ -12715,10 +12989,14 @@ salones de clase,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 mapa de la upq,mapa_campus,"**Mapa del campus UPQ**
@@ -12726,10 +13004,14 @@ mapa de la upq,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 en que edificio esta mi carrera,mapa_campus,"**Mapa del campus UPQ**
@@ -12737,10 +13019,14 @@ en que edificio esta mi carrera,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde esta el salon de artes visuales,mapa_campus,"**Mapa del campus UPQ**
@@ -12748,10 +13034,14 @@ donde esta el salon de artes visuales,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 plano de la universidad,mapa_campus,"**Mapa del campus UPQ**
@@ -12759,10 +13049,14 @@ plano de la universidad,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde se encuentra la cafeteria principal,mapa_campus,"**Mapa del campus UPQ**
@@ -12770,10 +13064,14 @@ donde se encuentra la cafeteria principal,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 edificio de talleres,mapa_campus,"**Mapa del campus UPQ**
@@ -12781,10 +13079,14 @@ edificio de talleres,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 como llego al edificio cidea,mapa_campus,"**Mapa del campus UPQ**
@@ -12792,10 +13094,14 @@ como llego al edificio cidea,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 donde estan las canchas de usos multiples,mapa_campus,"**Mapa del campus UPQ**
@@ -12803,10 +13109,14 @@ donde estan las canchas de usos multiples,mapa_campus,"**Mapa del campus UPQ**
 - **Servicios y recreación:** **Biblioteca**, Cafetería Principal, Cafetería cerca del Edificio A / canchas, Canchas de Usos Múltiples 1 y 2, cancha de fútbol soccer y canchas deportivas externas.
 - **Accesos:** Caseta 1 (entrada/salida), Caseta 2 (entrada) y zonas de estacionamiento.
 
-**Ubicaciones conocidas:**
-- Centro de Idiomas: planta alta del **Edificio A**.
-- Dirección de Vinculación (servicio social, estancias): **Edificio Biblioteca**, primer piso.
-- Sala Isóptica: **Edificio C** · Salón de Artes Visuales: **LT1** · Salones de talleres: **TCC**.
+**Qué hay en cada edificio:**
+- **Edificio A:** aulas; Centro de Idiomas en la planta alta.
+- **Edificios B y C:** salas isópticas y salones de cómputo; el **C** tiene el laboratorio de redes.
+- **CIDEA y CAPTA:** talleres de la carrera de Tecnología Automotriz.
+- **LT1:** sala 3D, Salón de Artes Visuales y laboratorios de Manufactura.
+- **Biblioteca:** en el primer piso está la Dirección de Vinculación.
+
+**Códigos de salón:** LT1, A, B, C, D (Biblioteca), CI (CIDEA) o CA (CAPTA) + guion + planta (1 = baja, 2 = alta) + número de salón. Ejemplo: **B-102** = Edificio B, planta baja, salón 02.
 
 Tu horario en el **SII** indica el edificio y salón de cada materia."
 como rento una sala de la biblioteca,biblioteca,"**Servicios de Biblioteca** — Edificio Biblioteca · ext. 361
